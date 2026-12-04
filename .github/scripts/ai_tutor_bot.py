@@ -10,13 +10,59 @@ def gh_api(method, url, token, payload=None):
     headers = {
         "Authorization": f"Bearer {token}",
         "Accept": "application/vnd.github+json",
-        "User-Agent": "SlowStarterAI-Friend",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "SlowStarterAI-Friend/1.0",
     }
     if data is not None:
         headers["Content-Type"] = "application/json; charset=utf-8"
     req = urllib.request.Request(url, data=data, headers=headers, method=method)
     with urllib.request.urlopen(req, timeout=45) as r:
         return json.load(r)
+
+
+def call_github_models(token, messages):
+    endpoints = [
+        ("https://models.github.ai/inference/chat/completions", "openai/gpt-4o-mini"),
+        ("https://models.github.ai/inference/chat/completions", "openai/gpt-4.1-mini"),
+        ("https://models.inference.ai.azure.com/chat/completions", "gpt-4o-mini"),
+    ]
+    last_err = ""
+    for url, model in endpoints:
+        payload = json.dumps({
+            "model": model,
+            "messages": messages,
+            "temperature": 0.7,
+            "max_tokens": 1400,
+        }, ensure_ascii=False).encode("utf-8")
+        req = urllib.request.Request(
+            url,
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Accept": "application/vnd.github+json",
+                "X-GitHub-Api-Version": "2022-11-28",
+                "Content-Type": "application/json; charset=utf-8",
+                "User-Agent": "SlowStarterAI-Friend/1.0",
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                raw = r.read().decode("utf-8", "replace")
+                print(f"[LLM] {url} ({model}) -> HTTP {r.status}, len={len(raw)}")
+                if not raw.strip():
+                    last_err = f"Empty body from {url} (HTTP {r.status}, headers={dict(r.headers)})"
+                    continue
+                data = json.loads(raw)
+                return data["choices"][0]["message"]["content"], model
+        except urllib.error.HTTPError as e:
+            eb = e.read().decode("utf-8", "replace")[:400]
+            print(f"[LLM HTTP Error] {url} ({model}) -> {e.code}: {eb}")
+            last_err = f"HTTP {e.code}: {eb}"
+        except Exception as ex:
+            print(f"[LLM Error] {url} ({model}) -> {ex}")
+            last_err = str(ex)
+    raise SystemExit(f"All GitHub Models endpoints failed: {last_err}")
 
 
 def main():
@@ -74,32 +120,14 @@ def main():
         role = "assistant" if c.get("user", {}).get("login") == "github-actions[bot]" else "user"
         messages.append({"role": role, "content": (c.get("body") or "")[:2500]})
 
-    llm_req = urllib.request.Request(
-        "https://models.github.ai/inference/chat/completions",
-        data=json.dumps({
-            "model": "openai/gpt-4o-mini",
-            "messages": messages,
-            "temperature": 0.7,
-            "max_tokens": 1400,
-        }, ensure_ascii=False).encode("utf-8"),
-        headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(llm_req, timeout=60) as r:
-            res = json.load(r)
-    except urllib.error.HTTPError as e:
-        err_body = e.read().decode("utf-8", "ignore")
-        raise SystemExit(f"GitHub Models API error ({e.code}): {err_body}")
-
-    reply = res["choices"][0]["message"]["content"]
+    reply, used_model = call_github_models(token, messages)
     reply += (
         "\n\n---\n"
-        "<sub>🤖 『슬로우 스타터를 위한 AI 친구 만들기』 AI 친구 (GitHub Models GPT-4o-mini) · "
+        f"<sub>🤖 『슬로우 스타터를 위한 AI 친구 만들기』 AI 친구 (GitHub Models `{used_model}`) · "
         "이어서 아래에 댓글을 남기시면 깊은 대화를 계속 나눌 수 있습니다!</sub>"
     )
     gh_api("POST", f"https://api.github.com/repos/{repo}/issues/{num}/comments", token, {"body": reply})
-    print(f"Posted AI 친구 reply to issue #{num}")
+    print(f"Posted AI 친구 reply to issue #{num} using {used_model}")
 
 
 if __name__ == "__main__":
