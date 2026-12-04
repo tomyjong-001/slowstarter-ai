@@ -244,11 +244,11 @@ ${selfTxt}
       return data.candidates?.[0]?.content?.parts?.map(p => p.text).join("") || "응답이 비어 있습니다.";
     }
 
-    if (cfg.provider === "github") {
-      if (!cfg.apiKey) throw new Error("GitHub PAT(models:read 권한)를 ⚙️ LLM 연결에서 먼저 입력해 주세요.");
-      const model = cfg.model || "openai/gpt-4o-mini";
+    if (cfg.provider === "groq") {
+      if (!cfg.apiKey) throw new Error("Groq 무료 API 키를 ⚙️ 실시간 LLM 연결에서 먼저 입력해 주세요.");
+      const model = cfg.model || "llama-3.3-70b-versatile";
       const messages = [{ role: "system", content: sysWithRag }, ...recent, { role: "user", content: userMsg }];
-      const res = await fetch("https://models.github.ai/inference/chat/completions", {
+      const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -257,7 +257,7 @@ ${selfTxt}
         body: JSON.stringify({ model, messages, temperature: 0.7, max_tokens: 1400 }),
       });
       const data = await res.json();
-      if (!res.ok) throw new Error(data.error?.message || `GitHub Models HTTP ${res.status}`);
+      if (!res.ok) throw new Error(data.error?.message || `Groq HTTP ${res.status}`);
       return data.choices?.[0]?.message?.content || "응답이 비어 있습니다.";
     }
 
@@ -310,7 +310,7 @@ ${selfTxt}
     const labels = {
       builtin: "내장 사상·46강 AI 도우미 (즉시 무료)",
       gemini: `Google Gemini 실시간 대화 (${cfg.model || "gemini-2.5-flash"})`,
-      github: `GitHub Models 실시간 대화 (${cfg.model || "openai/gpt-4o-mini"})`,
+      groq: `Groq 실시간 대화 (${cfg.model || "llama-3.3-70b-versatile"})`,
       openai: `OpenAI 실시간 대화 (${cfg.model || "gpt-4o-mini"})`,
       proxy: "Cloudflare Worker 실시간 LLM 연결됨",
     };
@@ -374,7 +374,7 @@ ${selfTxt}
             <p style="color:var(--muted);font-size:13px;margin-top:4px;">저자의 AI 철학, 'AI인 저'를 이해하는 진솔한 대화부터 전권 46강 실무 질문까지 자유롭게 이야기해 보세요.</p>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <a class="ai-mini-btn" href="${REPO_ISSUES_URL}" target="_blank" rel="noopener">💬 GitHub 무료 GPT-4o-mini 대화 (키 불필요)</a>
+            <a class="ai-mini-btn" href="${REPO_ISSUES_URL}" target="_blank" rel="noopener">💬 GitHub Issues AI 친구 대화방</a>
             <button class="ai-mini-btn accent" id="aiToggleCfgBtn" type="button">⚙️ 실시간 LLM 연결</button>
             <button class="ai-mini-btn" id="aiClearBtn" type="button">🗑️ 대화 초기화</button>
           </div>
@@ -386,26 +386,26 @@ ${selfTxt}
               <select id="aiProvSel">
                 <option value="builtin">내장 사상·46강 AI 도우미 (키 없이 즉시 무료)</option>
                 <option value="gemini">Google Gemini API (무료 키 — gemini-2.5-flash)</option>
-                <option value="github">GitHub Models (무료 PAT — openai/gpt-4o-mini)</option>
+                <option value="groq">Groq API (무료 키 — llama-3.3-70b-versatile)</option>
                 <option value="openai">OpenAI API (gpt-4o-mini)</option>
                 <option value="proxy">Cloudflare Worker 프록시 URL</option>
               </select>
             </label>
-            <label id="aiKeyWrap">API 키 / 토큰 (내 브라우저에만 저장 · GitHub 전송 안 됨)
-              <input id="aiKeyInput" type="password" placeholder="AIza... 또는 github_pat_... 또는 sk-...">
+            <label id="aiKeyWrap">API 키 (내 브라우저에만 저장 · GitHub 전송 안 됨)
+              <input id="aiKeyInput" type="password" placeholder="AIza... 또는 gsk_... 또는 sk-...">
             </label>
             <label id="aiProxyWrap" style="display:none;">프록시 URL
               <input id="aiProxyInput" type="url" placeholder="https://slowstarter-llm.yourname.workers.dev">
             </label>
             <label>모델명 (비우면 추천 무료 기본 모델 사용)
-              <input id="aiModelInput" type="text" placeholder="예: gemini-2.5-flash / openai/gpt-4o-mini">
+              <input id="aiModelInput" type="text" placeholder="예: gemini-2.5-flash / llama-3.3-70b-versatile">
             </label>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:10px;">
             <div style="font-size:12px;color:var(--muted);">
               🔑 무료 키 발급: <a href="https://aistudio.google.com/apikey" target="_blank" class="chat-link">Google AI Studio (Gemini 무료)</a> ·
-              <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" class="chat-link">GitHub PAT (Models 무료)</a> ·
-              <a href="https://github.com/tomyjong-001/slowstarter-ai/blob/main/philosophy.json" target="_blank" class="chat-link">저자 사상 파일(philosophy.json) 보기</a>
+              <a href="https://console.groq.com/keys" target="_blank" class="chat-link">Groq Console (무료)</a> ·
+              <a href="https://github.com/tomyjong-001/slowstarter-ai/blob/main/philosophy.json" target="_blank" class="chat-link">저자 사상 파일(philosophy.json)</a>
             </div>
             <div style="display:flex;gap:8px;">
               <button class="ai-mini-btn" id="aiResetKeyBtn" type="button">키 삭제</button>
@@ -442,7 +442,7 @@ ${selfTxt}
 
     function toggleCfgFields() {
       const p = provSel.value;
-      keyWrap.style.display = (p === "gemini" || p === "github" || p === "openai") ? "flex" : "none";
+      keyWrap.style.display = (p === "gemini" || p === "groq" || p === "openai") ? "flex" : "none";
       proxyWrap.style.display = p === "proxy" ? "flex" : "none";
     }
     provSel.value = cfg.provider;
