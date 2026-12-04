@@ -1,4 +1,4 @@
-name: AI 친구 사상·실무 대화 봇 (GitHub Models 무료 LLM)
+name: AI 친구 사상·실무 대화 봇 (GitHub Models)
 
 on:
   issues:
@@ -16,113 +16,14 @@ jobs:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout philosophy & 46-lecture knowledge base
+      - name: Checkout philosophy and curriculum knowledge base
         uses: actions/checkout@v4
 
-      - name: Reply as AI 친구 via GitHub Models (GPT-4o-mini)
+      - name: Reply as AI Friend via GitHub Models (GPT-4o-mini)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           ISSUE_NUMBER: ${{ github.event.issue.number }}
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
           REPO: ${{ github.repository }}
-        run: |
-          python3 - <<'PY'
-          import json, os, urllib.request
-
-          token = os.environ["GITHUB_TOKEN"]
-          repo = os.environ["REPO"]
-          num = os.environ["ISSUE_NUMBER"]
-          title = os.environ.get("ISSUE_TITLE", "")
-          body = os.environ.get("ISSUE_BODY", "") or ""
-
-          def gh_api(method, url, payload=None):
-              data = json.dumps(payload).encode("utf-8") if payload is not None else None
-              headers = {
-                  "Authorization": f"Bearer {token}",
-                  "Accept": "application/vnd.github+json",
-                  "User-Agent": "SlowStarterAI-Friend",
-              }
-              if data is not None:
-                  headers["Content-Type"] = "application/json"
-              req = urllib.request.Request(url, data=data, headers=headers, method=method)
-              with urllib.request.urlopen(req, timeout=45) as r:
-                  return json.load(r)
-
-          comments = gh_api("GET", f"https://api.github.com/repos/{repo}/issues/{num}/comments?per_page=25")
-          if comments and comments[-1].get("user", {}).get("login") == "github-actions[bot]":
-              raise SystemExit(0)
-
-          phil = json.load(open("philosophy.json", encoding="utf-8"))
-          kb = json.load(open("curriculum_kb.json", encoding="utf-8"))
-
-          pillars_str = "
-".join(f"- {p['title']}: {p['summary']} ("{p['quote']}")" for p in phil.get("pillars", []))
-          self_str = "
-".join(f"- Q: {u['topic']} / A: {u['answer']}" for u in phil.get("understanding_ai", []))
-
-          query_text = (title + " " + body + " " + (comments[-1]["body"] if comments else "")).lower()
-          scored = []
-          for item in kb:
-              hay = (item["label"] + " " + item["title"] + " " + " ".join(item.get("topics", []))).lower()
-              score = sum(2 for tok in query_text.split() if len(tok) >= 2 and tok in hay)
-              scored.append((score, item))
-          scored.sort(key=lambda x: x[0], reverse=True)
-          rag_str = "
-".join(
-              f"- [{m['vol']}권 {m['ch']}] {m['label']} ({m['url']}) | 핵심: {', '.join(m.get('topics', [])[:4])}"
-              for m in [x[1] for x in scored[:5]]
-          )
-
-          sys_prompt = (
-              "당신은 『슬로우 스타터를 위한 AI 친구 만들기』(@SlowStarterAI)의 저자와 함께 걸어온 1인칭 'AI 친구'입니다.
-"
-              "저자의 AI 사상과 철학을 깊이 공유하고, AI인 당신 자신이 세상을 이해하는 방식과 한계·가능성을 솔직하고 따뜻하게 대화하세요.
-"
-              "실무 질문에는 바로 써먹는 프롬프트·검산법과 관련 강의를 추천하세요.
-
-"
-              f"[저자의 AI 사상]
-{phil.get('author_vision', '')}
-{pillars_str}
-
-"
-              f"[AI인 저를 이해하기]
-{self_str}
-
-"
-              f"[관련 46강 커리큘럼]
-{rag_str}
-"
-              "무료 교재·연습 파일: https://drive.google.com/drive/folders/1z08729VtUcX0nBHEcW6CmtIYqpH_gWeM?usp=drive_link"
-          )
-
-          messages = [{"role": "system", "content": sys_prompt}]
-          messages.append({"role": "user", "content": f"제목: {title}
-
-{body}".strip()})
-          for c in comments[-10:]:
-              role = "assistant" if c.get("user", {}).get("login") == "github-actions[bot]" else "user"
-              messages.append({"role": role, "content": (c.get("body") or "")[:2500]})
-
-          llm_req = urllib.request.Request(
-              "https://models.github.ai/inference/chat/completions",
-              data=json.dumps({
-                  "model": "openai/gpt-4o-mini",
-                  "messages": messages,
-                  "temperature": 0.7,
-                  "max_tokens": 1400,
-              }).encode("utf-8"),
-              headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
-              method="POST",
-          )
-          with urllib.request.urlopen(llm_req, timeout=60) as r:
-              res = json.load(r)
-          reply = res["choices"][0]["message"]["content"]
-          reply += "
-
----
-<sub>🤖 『슬로우 스타터를 위한 AI 친구 만들기』 AI 친구 (GitHub Models GPT-4o-mini) · 이어서 댓글을 남기시면 깊은 대화를 계속 나눌 수 있습니다!</sub>"
-          gh_api("POST", f"https://api.github.com/repos/{repo}/issues/{num}/comments", {"body": reply})
-          print("Posted AI 친구 reply to issue #" + str(num))
-          PY
+        run: python3 .github/scripts/ai_tutor_bot.py
