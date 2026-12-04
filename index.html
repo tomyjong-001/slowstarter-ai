@@ -59,6 +59,42 @@
   .footer-cta { margin-top:44px; background:linear-gradient(135deg,#1f2940,#251d3a); border:1px solid var(--orange); border-radius:20px; padding:28px 22px; text-align:center; }
   .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--green); color:#0b1a14; padding:10px 20px; border-radius:999px; font-weight:800; font-size:14px; opacity:0; pointer-events:none; transition:opacity .2s; z-index:99; }
   .toast.show { opacity:1; }
+
+  /* 저자의 AI 사상 카드 + AI 친구 LLM 챗봇 위젯 */
+  .phil-section { margin:28px 0 18px; }
+  .phil-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+  .phil-card { text-align:left; background:linear-gradient(145deg,#18243c,#131d32); border:1px solid #2b3f66; border-radius:16px; padding:16px; color:var(--text); cursor:pointer; transition:border-color .15s,transform .15s; }
+  .phil-card:hover { border-color:var(--orange); transform:translateY(-2px); }
+  .phil-title { font-size:14px; font-weight:800; color:#ffbe8d; margin-bottom:6px; }
+  .phil-quote { font-size:12.5px; color:#c8d7ef; line-height:1.55; }
+  .ai-box { margin:14px 0 34px; background:linear-gradient(180deg,#152138,#111a2d); border:1.5px solid var(--teal); border-radius:22px; padding:20px; box-shadow:0 12px 32px rgba(0,0,0,.32); }
+  .ai-head { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+  .ai-badge { font-size:12px; font-weight:800; padding:4px 11px; border-radius:999px; background:rgba(45,212,191,.16); color:var(--teal); border:1px solid rgba(45,212,191,.45); }
+  .ai-mini-btn { display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border-radius:10px; font-size:12px; font-weight:800; background:rgba(255,255,255,.07); color:var(--text); border:1px solid var(--line); cursor:pointer; }
+  .ai-mini-btn.accent { background:var(--orange); color:#111722; border-color:var(--orange); }
+  .ai-cfg { background:#0c1322; border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
+  .ai-cfg-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  .ai-cfg label { display:flex; flex-direction:column; gap:5px; font-size:12px; color:var(--muted); font-weight:700; }
+  .ai-cfg select, .ai-cfg input { padding:9px 11px; border-radius:10px; border:1px solid var(--line); background:#142038; color:var(--text); font-size:13px; }
+  .ai-chips { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:12px; }
+  .ai-chip { padding:7px 12px; border-radius:999px; background:#1a2944; border:1px solid #2e4268; color:#dbe7fb; font-size:12px; font-weight:700; cursor:pointer; transition:border-color .15s; }
+  .ai-chip:hover { border-color:var(--orange); color:#fff; }
+  .ai-log { height:350px; overflow-y:auto; background:#0b111e; border:1px solid #223250; border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:12px; }
+  .chat-msg { display:flex; flex-direction:column; max-width:92%; }
+  .chat-msg.user { align-self:flex-end; align-items:flex-end; }
+  .chat-msg.assistant { align-self:flex-start; align-items:flex-start; }
+  .chat-who { font-size:11px; color:var(--muted); margin-bottom:4px; font-weight:700; }
+  .chat-bubble { padding:11px 14px; border-radius:14px; font-size:14px; line-height:1.68; word-break:break-word; }
+  .chat-msg.user .chat-bubble { background:var(--orange); color:#111722; font-weight:700; border-bottom-right-radius:4px; }
+  .chat-msg.assistant .chat-bubble { background:#182640; color:#eef3fc; border:1px solid #2b3e63; border-bottom-left-radius:4px; }
+  .chat-msg.loading .chat-bubble { opacity:.7; font-style:italic; }
+  .chat-code { background:#090e18; border:1px solid #26385a; border-radius:10px; padding:10px 12px; margin:8px 0; overflow-x:auto; font-size:12.5px; color:#d7e7ff; }
+  .chat-inline { background:rgba(45,212,191,.16); color:var(--teal); padding:1px 6px; border-radius:6px; font-size:13px; }
+  .chat-link { color:#7dd3fc; text-decoration:underline; }
+  .ai-form { display:flex; gap:8px; margin-top:12px; }
+  .ai-form input { flex:1; padding:12px 14px; border-radius:12px; border:1px solid #30456c; background:#0b111e; color:var(--text); font-size:14px; }
+  .ai-form button { padding:12px 20px; border-radius:12px; border:none; background:var(--teal); color:#0b1820; font-weight:900; font-size:14px; cursor:pointer; }
+  .ai-fab { position:fixed; right:20px; bottom:22px; background:var(--orange); color:#111722; font-weight:900; font-size:14px; padding:12px 18px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,.45); z-index:90; }
 </style>
 </head>
 <body>
@@ -70,9 +106,12 @@
     <div class="cta-row">
       <a class="btn btn-primary" href="https://www.youtube.com/playlist?list=PLNOFHptKk6pY" target="_blank">▶ 전권 46강 처음부터 이어보기</a>
       <a class="btn btn-teal" href="https://drive.google.com/drive/folders/1z08729VtUcX0nBHEcW6CmtIYqpH_gWeM?usp=drive_link" target="_blank">📁 무료 교재(.docx) & 연습파일 받기</a>
+      <a class="btn btn-outline" style="border-color:var(--teal);color:var(--teal);" href="#ai-chat">🤖 AI 친구와 대화하기</a>
       <a class="btn btn-outline" href="https://www.youtube.com/@SlowStarterAI?sub_confirmation=1" target="_blank">🔔 유튜브 무료 구독</a>
     </div>
   </section>
+
+  <div id="aiTutorMount"></div>
 
   <section class="stats">
     <div class="stat"><strong>46강 완결</strong><span>1권 17강 · 2권 19강 · 3권 10강</span></div>
@@ -200,5 +239,6 @@ function copyPrompt(id) {
 }
 renderLectures();
 </script>
+<script src="ai-chat.js"></script>
 </body>
 </html>

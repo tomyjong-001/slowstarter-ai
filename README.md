@@ -12,6 +12,12 @@
 - 🔔 **YouTube `@SlowStarterAI` 원클릭 구독**: https://www.youtube.com/@SlowStarterAI?sub_confirmation=1
 - 📩 **전자책 출간 알림 · 기업/기관 AI 실무 특강 문의**: `tomyjong2@gmail.com`
 
+
+## 🤖 저자의 AI 사상 & AI 친구(LLM)와 대화하는 2가지 방법
+1. **웹사이트 AI 친구 대화방 (사상 카드 · 내장 무료 대화 + Gemini / GitHub Models / OpenAI 연결)**: https://tomyjong-001.github.io/slowstarter-ai/#ai-chat
+2. **GitHub Issues 무료 GPT-4o-mini 깊은 1:1 대화 (API 키 불필요)**: [새 대화 열기](https://github.com/tomyjong-001/slowstarter-ai/issues/new?labels=ai-chat&title=%5BAI%20%EC%B9%9C%EA%B5%AC%20%EB%8C%80%ED%99%94%5D%20) → 이슈나 댓글을 남기면 저자의 AI 사상(`philosophy.json`)과 46강 지식을 품은 AI 친구가 자동 답변합니다!
+- ✍️ **저자의 AI 사상 원문 편집**: [`philosophy.json`](philosophy.json)에 새로운 생각이나 에세이를 추가하면 웹 챗봇과 GitHub 봇에 즉시 반영됩니다.
+
 ## 전 3권 46강 전체 목차
 
 | 번호 | 권 · 장 | 강의 제목 | 바로 보기 |
