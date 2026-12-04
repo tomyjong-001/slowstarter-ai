@@ -5,6 +5,7 @@
 ![채널 배너](og-banner.png)
 
 ## 바로가기
+- 🌐 **공식 인터랙티브 46강 검색·프롬프트 허브**: https://tomyjong-001.github.io/slowstarter-ai/
 - ▶️ **전권 46강 처음부터 자동 이어보기**: https://www.youtube.com/playlist?list=PLNOFHptKk6pY
 - 🔥 **1분 핵심 쇼츠 모음 재생목록**: https://www.youtube.com/playlist?list=PLJyj0dWTNSe0
 - 📁 **전권 무료 교재(.docx) & 실습 파일(ZIP)**: https://drive.google.com/drive/folders/1z08729VtUcX0nBHEcW6CmtIYqpH_gWeM?usp=drive_link
