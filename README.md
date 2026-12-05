@@ -10,7 +10,7 @@
 - 🔥 **1분 핵심 쇼츠 모음 재생목록**: https://www.youtube.com/playlist?list=PLJyj0dWTNSe0
 - 📁 **전권 무료 교재(.docx) & 실습 파일(ZIP)**: https://drive.google.com/drive/folders/1z08729VtUcX0nBHEcW6CmtIYqpH_gWeM?usp=drive_link
 - 🔔 **YouTube `@SlowStarterAI` 원클릭 구독**: https://www.youtube.com/@SlowStarterAI?sub_confirmation=1
-- 📩 **전자책 출간 알림 · 기업/기관 AI 실무 특강 문의**: `tomyjong2@gmail.com`
+- 📩 **전자책 출간 알림 · 기업/기관 AI 실무 특강 문의 (구글 폼)**: https://docs.google.com/forms/d/e/1FAIpQLSfXY3F5oEKfzA0TF_enBBf3h91203BVr4beqZWi6gQq_B0xBw/viewform
 
 
 ## 🤖 저자의 AI 사상 & AI 친구(LLM)와 대화하는 2가지 방법
