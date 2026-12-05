@@ -1,0 +1,462 @@
+[
+  {
+    "num": 1,
+    "vol": 1,
+    "ch": "Preface 1",
+    "vid": "3rm1HzMqbOQ",
+    "label": "Vol 1 Preface 1 · A Word from Your AI Friend: Why Learn to Work with AI Now",
+    "title": "A Word from Your AI Friend: Why Learn to Work with AI Now",
+    "summary": "Why experienced professionals in their 40s & 50s hold the decisive advantage in the AI era: judgment over raw speed.",
+    "url": "https://youtu.be/3rm1HzMqbOQ?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 2,
+    "vol": 1,
+    "ch": "Preface 2",
+    "vid": "lQ7MCwJrVDc",
+    "label": "Vol 1 Preface 2 · How to Read This Book & Complete Curriculum Map",
+    "title": "How to Read This Book & Complete Curriculum Map",
+    "summary": "Navigating all 3 volumes—from everyday office work to programming and robotics—at a steady, stress-free pace.",
+    "url": "https://youtu.be/lQ7MCwJrVDc?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 3,
+    "vol": 1,
+    "ch": "Preface 3–4",
+    "vid": "l63B4G3oMv8",
+    "label": "Vol 1 Preface 3–4 · First Hands-On Practice & Core Safety Rules",
+    "title": "First Hands-On Practice & Core Safety Rules",
+    "summary": "Chat AI creates answers while search engines retrieve them; backup-first habits and privacy fundamentals.",
+    "url": "https://youtu.be/l63B4G3oMv8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 4,
+    "vol": 1,
+    "ch": "Chapter 1",
+    "vid": "h23158kSBbw",
+    "label": "Vol 1 Chapter 1 · Excel with AI: From Messy Tables & SUMIFS to 10-Second Verification",
+    "title": "Excel with AI: From Messy Tables & SUMIFS to 10-Second Verification",
+    "summary": "6-field Excel prompts, cleaning mixed dates/duplicates, structured tables (Ctrl+T), and catching silent AI formula mistakes.",
+    "url": "https://youtu.be/h23158kSBbw?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 5,
+    "vol": 1,
+    "ch": "Chapter 2",
+    "vid": "SREwg5tCPzM",
+    "label": "Vol 1 Chapter 2 · Word & Reports: Summarizing, Comparing & Removing the 4 AI Draft Traps",
+    "title": "Word & Reports: Summarizing, Comparing & Removing the 4 AI Draft Traps",
+    "summary": "Preserving exact figures instead of rounded guesses, eliminating fabricated causes, and enforcing consistent document styles.",
+    "url": "https://youtu.be/SREwg5tCPzM?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 6,
+    "vol": 1,
+    "ch": "Chapter 3",
+    "vid": "wYo0rnrAO9I",
+    "label": "Vol 1 Chapter 3 · PowerPoint: Structuring Presentations & Slide Drafts",
+    "title": "PowerPoint: Structuring Presentations & Slide Drafts",
+    "summary": "Why native placeholders beat manual text boxes, structuring executive storylines, and generating clean slide outlines.",
+    "url": "https://youtu.be/wYo0rnrAO9I?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 7,
+    "vol": 1,
+    "ch": "Chapter 4",
+    "vid": "d6r7NavQbI8",
+    "label": "Vol 1 Chapter 4 · PDF & Document Organization: Extracting & Cross-Checking Quotes",
+    "title": "PDF & Document Organization: Extracting & Cross-Checking Quotes",
+    "summary": "Separating quoted facts from AI interpretations, line-by-line invoice verification, and zero-indexed PDF splitting/merging.",
+    "url": "https://youtu.be/d6r7NavQbI8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 8,
+    "vol": 1,
+    "ch": "Chapter 5",
+    "vid": "uqgLzJMDZlo",
+    "label": "Vol 1 Chapter 5 · Data Cleaning: Making Messy Spreadsheets Analysis-Ready",
+    "title": "Data Cleaning: Making Messy Spreadsheets Analysis-Ready",
+    "summary": "Reading columns as text first (dtype=str), normalizing inconsistent region/product names via human-approved mapping tables.",
+    "url": "https://youtu.be/uqgLzJMDZlo?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 9,
+    "vol": 1,
+    "ch": "Chapter 6",
+    "vid": "UkR_K0t76-8",
+    "label": "Vol 1 Chapter 6 · Charts & Reporting: Turning Numbers into Persuasive Visuals",
+    "title": "Charts & Reporting: Turning Numbers into Persuasive Visuals",
+    "summary": "Writing takeaway-driven chart titles, avoiding truncated Y-axis distortion, and reconciling subtotals across views.",
+    "url": "https://youtu.be/UkR_K0t76-8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 10,
+    "vol": 1,
+    "ch": "Chapter 7",
+    "vid": "cc6Dms7A80g",
+    "label": "Vol 1 Chapter 7 · Question-Driven Analysis: Finding Root Causes Without Coding",
+    "title": "Question-Driven Analysis: Finding Root Causes Without Coding",
+    "summary": "Separating observed facts from hypotheses, asking AI for candidate explanations, and testing them against real numbers.",
+    "url": "https://youtu.be/cc6Dms7A80g?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 11,
+    "vol": 1,
+    "ch": "Chapter 8",
+    "vid": "AP0q_HFbfIE",
+    "label": "Vol 1 Chapter 8 · Image Generation Blueprint: The 5-Slot Visual Prompt Method",
+    "title": "Image Generation Blueprint: The 5-Slot Visual Prompt Method",
+    "summary": "Replacing vague adjectives ('luxury', 'nice') with concrete subject, lighting, material, composition, and text-safe margins.",
+    "url": "https://youtu.be/AP0q_HFbfIE?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 12,
+    "vol": 1,
+    "ch": "Chapter 9",
+    "vid": "KgY966rBnHI",
+    "label": "Vol 1 Chapter 9 · Photo Editing & Retouching: Original Preservation & Masked Edits",
+    "title": "Photo Editing & Retouching: Original Preservation & Masked Edits",
+    "summary": "Working on copies, scoping edits precisely, and verifying aspect ratios before publishing.",
+    "url": "https://youtu.be/KgY966rBnHI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 13,
+    "vol": 1,
+    "ch": "Chapter 10",
+    "vid": "h7hJ2urOcWY",
+    "label": "Vol 1 Chapter 10 · Posters, Card News & Logos: Separating Typography from Artwork",
+    "title": "Posters, Card News & Logos: Separating Typography from Artwork",
+    "summary": "5-tier font hierarchy (160px down to 38px), safe-zone enforcement, and single-source-of-truth dimensions.",
+    "url": "https://youtu.be/h7hJ2urOcWY?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 14,
+    "vol": 1,
+    "ch": "Chapter 11",
+    "vid": "H2nhj28GlGA",
+    "label": "Vol 1 Chapter 11 · Product Images & Thumbnails: Specs, Readability & Honesty",
+    "title": "Product Images & Thumbnails: Specs, Readability & Honesty",
+    "summary": "Designing click-worthy yet honest thumbnails that stay legible on mobile screens.",
+    "url": "https://youtu.be/H2nhj28GlGA?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 15,
+    "vol": 1,
+    "ch": "Chapter 12",
+    "vid": "8jjUaZxKj2A",
+    "label": "Vol 1 Chapter 12 · GIF & CSS Animations: Motion That Clarifies Rather Than Distracts",
+    "title": "GIF & CSS Animations: Motion That Clarifies Rather Than Distracts",
+    "summary": "Creating lightweight visual explainers and smooth micro-animations with AI assistance.",
+    "url": "https://youtu.be/8jjUaZxKj2A?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 16,
+    "vol": 1,
+    "ch": "Chapter 13",
+    "vid": "60yA1OcCMoE",
+    "label": "Vol 1 Chapter 13 · Short-Form Storyboarding: Designing 30-Second Vertical Videos in 6 Slots",
+    "title": "Short-Form Storyboarding: Designing 30-Second Vertical Videos in 6 Slots",
+    "summary": "Hook, visual proof, pacing, captions, and call-to-action engineering for YouTube Shorts and Reels.",
+    "url": "https://youtu.be/60yA1OcCMoE?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 17,
+    "vol": 1,
+    "ch": "Chapter 14",
+    "vid": "nxpVwIyJ8GI",
+    "label": "Vol 1 Chapter 14 · Data Animation: Smooth Interpolation & Static Summary Cards",
+    "title": "Data Animation: Smooth Interpolation & Static Summary Cards",
+    "summary": "Turning time-series tables into clear animated charts paired with verifiable summary frames.",
+    "url": "https://youtu.be/nxpVwIyJ8GI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 18,
+    "vol": 2,
+    "ch": "Chapter 1",
+    "vid": "7lPtNDlqYc0",
+    "label": "Vol 2 Chapter 1 · Dissecting a Programmer's Job: Specifications & Verification",
+    "title": "Dissecting a Programmer's Job: Specifications & Verification",
+    "summary": "Why one vague prompt yields three different sales totals—and why asking AI to surface gaps first prevents silent fabrication.",
+    "url": "https://youtu.be/7lPtNDlqYc0?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 19,
+    "vol": 2,
+    "ch": "Chapter 2",
+    "vid": "8uRxl1kCucs",
+    "label": "Vol 2 Chapter 2 · Writing Precise Requirements: 7-Part Specs & Example Tables",
+    "title": "Writing Precise Requirements: 7-Part Specs & Example Tables",
+    "summary": "Purpose, inputs, outputs, rules, edge cases, concrete examples, and done criteria before writing a single line of code.",
+    "url": "https://youtu.be/8uRxl1kCucs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 20,
+    "vol": 2,
+    "ch": "Chapter 3",
+    "vid": "2lt3fq3GLO4",
+    "label": "Vol 2 Chapter 3 · Reading, Running & Fixing Your First Program: Safe File Renamer",
+    "title": "Reading, Running & Fixing Your First Program: Safe File Renamer",
+    "summary": "Preventing silent overwrite accidents with copy-first testing, preview tables, rename logs, hash verification, and --undo.",
+    "url": "https://youtu.be/2lt3fq3GLO4?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 21,
+    "vol": 2,
+    "ch": "Chapter 4",
+    "vid": "gWlqG0O4aBc",
+    "label": "Vol 2 Chapter 4 · How AI Gets Code Wrong: 13 Failure Patterns & Boundary Tests",
+    "title": "How AI Gets Code Wrong: 13 Failure Patterns & Boundary Tests",
+    "summary": "Off-by-one integer division, 90/80 grade boundaries, Jan 31 date rollovers, greedy regexes, and how to catch them.",
+    "url": "https://youtu.be/gWlqG0O4aBc?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 22,
+    "vol": 2,
+    "ch": "Chapter 5",
+    "vid": "RWpX8f4Y6JI",
+    "label": "Vol 2 Chapter 5 · Tests Come First: Exposing Ambiguity Before Coding",
+    "title": "Tests Come First: Exposing Ambiguity Before Coding",
+    "summary": "Building concrete input/output test tables and mutation checks so broken code can never pass silently.",
+    "url": "https://youtu.be/RWpX8f4Y6JI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 23,
+    "vol": 2,
+    "ch": "Chapter 6",
+    "vid": "DncJ35TCYD8",
+    "label": "Vol 2 Chapter 6 · Errors & Debugging Conversations: Reading Beyond the Error Line",
+    "title": "Errors & Debugging Conversations: Reading Beyond the Error Line",
+    "summary": "Sharing exact tracebacks, expected vs. actual values, and dividing human judgment from AI diagnosis.",
+    "url": "https://youtu.be/DncJ35TCYD8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 24,
+    "vol": 2,
+    "ch": "Chapter 7",
+    "vid": "OTFbnhumPyU",
+    "label": "Vol 2 Chapter 7 · Files, Data & External Services: Handling Untrusted Inputs Safely",
+    "title": "Files, Data & External Services: Handling Untrusted Inputs Safely",
+    "summary": "Encodings, timeouts, schema validation, retries, and graceful degradation when external APIs fail.",
+    "url": "https://youtu.be/OTFbnhumPyU?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 25,
+    "vol": 2,
+    "ch": "Chapter 8",
+    "vid": "d5d2IyFuhDE",
+    "label": "Vol 2 Chapter 8 · Version Control & Rollback: Reading, Diffing & Reverting with Git",
+    "title": "Version Control & Rollback: Reading, Diffing & Reverting with Git",
+    "summary": "Staging vs. working tree, `git diff -w`, and the crucial difference between `reset --hard` and `revert`.",
+    "url": "https://youtu.be/d5d2IyFuhDE?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 26,
+    "vol": 2,
+    "ch": "Chapter 9",
+    "vid": "S8RsazIEFFg",
+    "label": "Vol 2 Chapter 9 · Security, Privacy & Secrets: The 4-Bucket Data Rule & Leak Prevention",
+    "title": "Security, Privacy & Secrets: The 4-Bucket Data Rule & Leak Prevention",
+    "summary": "Never pasting API keys or PII, masking customer names, `.env` chmod 600 permissions, and immediate key revocation.",
+    "url": "https://youtu.be/S8RsazIEFFg?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 27,
+    "vol": 2,
+    "ch": "Chapter 10",
+    "vid": "DnA4AIMBy3U",
+    "label": "Vol 2 Chapter 10 · Data Containers: Lists, Tuples, Dictionaries & Sets",
+    "title": "Data Containers: Lists, Tuples, Dictionaries & Sets",
+    "summary": "Choosing the right structure for order, immutability, fast lookup, and deduplication.",
+    "url": "https://youtu.be/DnA4AIMBy3U?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 28,
+    "vol": 2,
+    "ch": "Chapter 11",
+    "vid": "RIA-8ZL2Yko",
+    "label": "Vol 2 Chapter 11 · Stacks & Queues: Undo History & Task Pipelines",
+    "title": "Stacks & Queues: Undo History & Task Pipelines",
+    "summary": "LIFO vs. FIFO models in real workplace workflows and bounded queue backpressure.",
+    "url": "https://youtu.be/RIA-8ZL2Yko?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 29,
+    "vol": 2,
+    "ch": "Chapter 12",
+    "vid": "Jw9bQsomta8",
+    "label": "Vol 2 Chapter 12 · Linked Lists & Trees: Hierarchies, Folders & Organization Charts",
+    "title": "Linked Lists & Trees: Hierarchies, Folders & Organization Charts",
+    "summary": "Representing nested documents, folder trees, and recursive traversal without infinite loops.",
+    "url": "https://youtu.be/Jw9bQsomta8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 30,
+    "vol": 2,
+    "ch": "Chapter 13",
+    "vid": "oRNTm4p0zas",
+    "label": "Vol 2 Chapter 13 · Hashing & Search: Finding Matches Instantly with Keys & Indexes",
+    "title": "Hashing & Search: Finding Matches Instantly with Keys & Indexes",
+    "summary": "Hash collisions, inverted indexes, text normalization, and why exact matching fails on trailing spaces.",
+    "url": "https://youtu.be/oRNTm4p0zas?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 31,
+    "vol": 2,
+    "ch": "Chapter 14",
+    "vid": "kckMrnaqn3I",
+    "label": "Vol 2 Chapter 14 · Graphs & Shortest Paths: Modeling Relationships & Routes",
+    "title": "Graphs & Shortest Paths: Modeling Relationships & Routes",
+    "summary": "Nodes, edges, BFS, Dijkstra's algorithm, and cycle detection for dependency and routing problems.",
+    "url": "https://youtu.be/kckMrnaqn3I?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 32,
+    "vol": 2,
+    "ch": "Chapter 15",
+    "vid": "m_dd4RKJnMM",
+    "label": "Vol 2 Chapter 15 · Sorting & Complexity: Scaling Rules & Stability",
+    "title": "Sorting & Complexity: Scaling Rules & Stability",
+    "summary": "Why O(n²) explodes as data doubles, stable multi-key sorting, and avoiding accidental slowness.",
+    "url": "https://youtu.be/m_dd4RKJnMM?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 33,
+    "vol": 2,
+    "ch": "Chapter 16",
+    "vid": "ut0VZGfew8U",
+    "label": "Vol 2 Chapter 16 · Functions, Modules & Classes: Refactoring Without Breaking Behavior",
+    "title": "Functions, Modules & Classes: Refactoring Without Breaking Behavior",
+    "summary": "Decomposing long scripts into testable units verified by behavioral equivalence tests.",
+    "url": "https://youtu.be/ut0VZGfew8U?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 34,
+    "vol": 2,
+    "ch": "Chapter 17",
+    "vid": "e4rmhTD04gc",
+    "label": "Vol 2 Chapter 17 · Architecture Patterns: Layers, Pipelines & Event-Driven Design",
+    "title": "Architecture Patterns: Layers, Pipelines & Event-Driven Design",
+    "summary": "Structuring larger applications cleanly so changes stay isolated and predictable.",
+    "url": "https://youtu.be/e4rmhTD04gc?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 35,
+    "vol": 2,
+    "ch": "Chapter 18",
+    "vid": "RbjhjU_pFxU",
+    "label": "Vol 2 Chapter 18 · State Machines & Concurrency: Transition Tables, Locks & Idempotency",
+    "title": "State Machines & Concurrency: Transition Tables, Locks & Idempotency",
+    "summary": "Preventing race conditions and double-execution bugs with explicit state transition rules.",
+    "url": "https://youtu.be/RbjhjU_pFxU?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 36,
+    "vol": 2,
+    "ch": "Chapter 19",
+    "vid": "6HOc1S7qKas",
+    "label": "Vol 2 Chapter 19 · Design Review: Turning 'Looks Fine' into 'Verified'",
+    "title": "Design Review: Turning 'Looks Fine' into 'Verified'",
+    "summary": "Specification models, fault injection, and structured checklists before shipping any system.",
+    "url": "https://youtu.be/6HOc1S7qKas?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 37,
+    "vol": 3,
+    "ch": "Chapter 1",
+    "vid": "xhUkwiUk_hs",
+    "label": "Vol 3 Chapter 1 · Simulation Control: The Measure-Compare-Act Feedback Loop",
+    "title": "Simulation Control: The Measure-Compare-Act Feedback Loop",
+    "summary": "Building a room-temperature simulation from scratch, proportional control, steady-state error, and safety limits.",
+    "url": "https://youtu.be/xhUkwiUk_hs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 38,
+    "vol": 3,
+    "ch": "Chapter 2",
+    "vid": "CcBi-Q_-igs",
+    "label": "Vol 3 Chapter 2 · PID Control & Tuning: Past, Present & Future Error Combined",
+    "title": "PID Control & Tuning: Past, Present & Future Error Combined",
+    "summary": "P (present error), I (accumulated error), D (rate of change), Ziegler-Nichols tuning, anti-windup, and control period effects.",
+    "url": "https://youtu.be/CcBi-Q_-igs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 39,
+    "vol": 3,
+    "ch": "Chapter 3",
+    "vid": "2sCvVTg1fs0",
+    "label": "Vol 3 Chapter 3 · Sensors & Noise: Filtering Out Spikes Before Trusting Readings",
+    "title": "Sensors & Noise: Filtering Out Spikes Before Trusting Readings",
+    "summary": "Why a single 50°C spike ruins moving averages while median-then-EMA filtering and Kalman filters stay rock-solid.",
+    "url": "https://youtu.be/2sCvVTg1fs0?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 40,
+    "vol": 3,
+    "ch": "Chapter 4",
+    "vid": "f60r56btHqY",
+    "label": "Vol 3 Chapter 4 · Image Measurement 1: Pixels to Millimeters, Calibration & Uncertainty",
+    "title": "Image Measurement 1: Pixels to Millimeters, Calibration & Uncertainty",
+    "summary": "Edge detection, reference calibration standards, lens distortion, and quantifying measurement error.",
+    "url": "https://youtu.be/f60r56btHqY?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 41,
+    "vol": 3,
+    "ch": "Chapter 5",
+    "vid": "02GayANxE8A",
+    "label": "Vol 3 Chapter 5 · Image Measurement 2: Centroids, Angles & Tolerance Inspection",
+    "title": "Image Measurement 2: Centroids, Angles & Tolerance Inspection",
+    "summary": "Coordinate conventions, moment angles, defect inspection, and avoiding false rejects of good parts.",
+    "url": "https://youtu.be/02GayANxE8A?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 42,
+    "vol": 3,
+    "ch": "Chapter 6",
+    "vid": "8DbS7ckaIlI",
+    "label": "Vol 3 Chapter 6 · Wheeled Robots 1: Kinematics & Odometry Drift",
+    "title": "Wheeled Robots 1: Kinematics & Odometry Drift",
+    "summary": "Three silent ways encoder integration goes wrong: arc integration, wheel calibration, and heading drift.",
+    "url": "https://youtu.be/8DbS7ckaIlI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 43,
+    "vol": 3,
+    "ch": "Chapter 7",
+    "vid": "ZCXIySBI9K8",
+    "label": "Vol 3 Chapter 7 · Wheeled Robots 2: Path Tracking & Obstacle Avoidance",
+    "title": "Wheeled Robots 2: Path Tracking & Obstacle Avoidance",
+    "summary": "Pure pursuit tracking, lookahead distance tradeoffs, dynamic obstacles, and safe command specifications.",
+    "url": "https://youtu.be/ZCXIySBI9K8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 44,
+    "vol": 3,
+    "ch": "Chapter 8",
+    "vid": "uOJrtLctIQs",
+    "label": "Vol 3 Chapter 8 · Robot Arm Kinematics: Forward, Inverse & Singularities",
+    "title": "Robot Arm Kinematics: Forward, Inverse & Singularities",
+    "summary": "Why 'reachable' does not mean 'usable': joint limits, elbow-up/down solutions, and singularity avoidance.",
+    "url": "https://youtu.be/uOJrtLctIQs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 45,
+    "vol": 3,
+    "ch": "Chapter 9",
+    "vid": "lcp6Ocu_-5E",
+    "label": "Vol 3 Chapter 9 · Mobile Manipulators: Coordinate Chains from Camera Pixel to Gripper",
+    "title": "Mobile Manipulators: Coordinate Chains from Camera Pixel to Gripper",
+    "summary": "Chaining world, base, camera, and end-effector frames with strict workspace safety bounds.",
+    "url": "https://youtu.be/lcp6Ocu_-5E?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 46,
+    "vol": 3,
+    "ch": "Chapter 10",
+    "vid": "jnpIdOmW0OI",
+    "label": "Vol 3 Chapter 10 · Humanoid Intro & Series Finale: Balance, Stepping & Honest Engineering",
+    "title": "Humanoid Intro & Series Finale: Balance, Stepping & Honest Engineering",
+    "summary": "Inverted pendulum balance, torque limits, why stepping forward boosts push recovery by 2.5×, and catching simulation bugs.",
+    "url": "https://youtu.be/jnpIdOmW0OI?list=PLNOFHptKk6pY"
+  }
+]

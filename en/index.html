@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making an AI Friend for Slow Starters | 46 Free AI Lectures, English Textbook & AI Chat</title>
+<meta name="description" content="Free 3-volume, 46-lecture AI curriculum & English companion textbook for 40s-50s professionals and slow starters: Office Automation, AI Programming & Design, Control & Robotics (@SlowStarterAI).">
+<link rel="alternate" hreflang="ko" href="https://tomyjong-001.github.io/slowstarter-ai/">
+<link rel="alternate" hreflang="en" href="https://tomyjong-001.github.io/slowstarter-ai/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tomyjong-001.github.io/slowstarter-ai/en/">
+<meta property="og:title" content="Making an AI Friend for Slow Starters | 46 Free Lectures & AI Philosophy Hub">
+<meta property="og:description" content="From Excel verification and safe folder automation to Python software design and humanoid robotics—all 3 volumes free (@SlowStarterAI).">
+<meta property="og:image" content="https://tomyjong-001.github.io/slowstarter-ai/og-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23f58243'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='%23111722' font-weight='bold'>AI</text></svg>">
+<style>
+  :root {
+    --bg:#0d1321; --card:#162033; --line:#2b3b5b;
+    --text:#f3f6fb; --muted:#9fb0cc; --orange:#f58243; --teal:#2dd4bf; --gold:#fbbf24; --green:#34d399;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1080px; margin:0 auto; padding:20px 18px 80px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; flex-wrap:wrap; gap:10px; }
+  .lang-switch { display:inline-flex; gap:6px; background:var(--card); border:1px solid var(--line); padding:4px; border-radius:12px; font-size:13px; font-weight:800; }
+  .lang-switch a { padding:6px 12px; border-radius:9px; color:var(--muted); }
+  .lang-switch a.active { background:var(--orange); color:#111722; }
+  .hero { background:linear-gradient(135deg,#142038 0%,#1d2b49 55%,#142a32 100%); border:1px solid var(--line); border-radius:24px; padding:42px 28px; text-align:center; }
+  .badge { display:inline-block; padding:6px 16px; border-radius:999px; background:rgba(245,130,67,.14); border:1px solid var(--orange); color:#ffba8a; font-weight:700; font-size:14px; margin-bottom:16px; }
+  h1 { font-size:clamp(28px,4.5vw,44px); font-weight:900; letter-spacing:-0.02em; margin-bottom:12px; }
+  .sub { color:var(--muted); font-size:clamp(15px,2.1vw,18px); max-width:760px; margin:0 auto 26px; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:13px 20px; border-radius:14px; font-weight:800; font-size:15px; transition:transform .15s,opacity .15s; cursor:pointer; border:none; }
+  .btn:hover { transform:translateY(-2px); opacity:.95; }
+  .btn-primary { background:var(--orange); color:#111722; }
+  .btn-teal { background:var(--teal); color:#0c1820; }
+  .btn-gold { background:var(--gold); color:#141a24; }
+  .btn-outline { background:rgba(255,255,255,.06); color:var(--text); border:1px solid var(--line); }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:24px 0 36px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; text-align:center; }
+  .stat strong { display:block; font-size:25px; color:var(--teal); }
+  .stat span { font-size:13px; color:var(--muted); }
+  h2 { font-size:23px; font-weight:800; margin:38px 0 14px; display:flex; align-items:center; gap:10px; }
+  .prompt-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .prompt-card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+  .prompt-card pre { white-space:pre-wrap; font-family:inherit; font-size:13px; color:#d7e3f5; background:#0b111e; padding:12px; border-radius:10px; border:1px solid #22304c; max-height:190px; overflow:auto; }
+  .copy-btn { align-self:flex-start; background:var(--gold); color:#151a24; border:none; border-radius:10px; padding:8px 14px; font-weight:800; font-size:13px; cursor:pointer; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; align-items:center; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; }
+  .tab { padding:9px 15px; border-radius:12px; background:var(--card); border:1px solid var(--line); color:var(--muted); font-weight:700; font-size:14px; cursor:pointer; }
+  .tab.active { background:var(--orange); color:#111722; border-color:var(--orange); }
+  .search { flex:1; min-width:220px; padding:10px 14px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--text); font-size:14px; }
+  .lec-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:12px; }
+  .lec { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; gap:6px; transition:border-color .15s,transform .15s; }
+  .lec:hover { border-color:var(--teal); transform:translateY(-2px); }
+  .lec-top { display:flex; justify-content:space-between; align-items:center; font-size:12px; font-weight:800; }
+  .v1 { color:var(--orange); } .v2 { color:var(--teal); } .v3 { color:var(--gold); }
+  .lec-title { font-size:15px; font-weight:700; color:var(--text); }
+  .lec-sub { font-size:12.5px; color:var(--muted); }
+  .footer-cta { margin-top:44px; background:linear-gradient(135deg,#1f2940,#251d3a); border:1px solid var(--orange); border-radius:20px; padding:28px 22px; text-align:center; }
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--green); color:#0b1a14; padding:10px 20px; border-radius:999px; font-weight:800; font-size:14px; opacity:0; pointer-events:none; transition:opacity .2s; z-index:99; }
+  .toast.show { opacity:1; }
+  /* Philosophy Cards + AI Friend Chat */
+  .phil-section { margin:28px 0 18px; }
+  .phil-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+  .phil-card { text-align:left; background:linear-gradient(145deg,#18243c,#131d32); border:1px solid #2b3f66; border-radius:16px; padding:16px; color:var(--text); cursor:pointer; transition:border-color .15s,transform .15s; }
+  .phil-card:hover { border-color:var(--orange); transform:translateY(-2px); }
+  .phil-title { font-size:14px; font-weight:800; color:#ffbe8d; margin-bottom:6px; }
+  .phil-quote { font-size:12.5px; color:#c8d7ef; line-height:1.55; }
+  .ai-box { margin:14px 0 34px; background:linear-gradient(180deg,#152138,#111a2d); border:1.5px solid var(--teal); border-radius:22px; padding:20px; box-shadow:0 12px 32px rgba(0,0,0,.32); }
+  .ai-head { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+  .ai-badge { font-size:12px; font-weight:800; padding:4px 11px; border-radius:999px; background:rgba(45,212,191,.16); color:var(--teal); border:1px solid rgba(45,212,191,.45); }
+  .ai-mini-btn { display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border-radius:10px; font-size:12px; font-weight:800; background:rgba(255,255,255,.07); color:var(--text); border:1px solid var(--line); cursor:pointer; }
+  .ai-mini-btn.accent { background:var(--orange); color:#111722; border-color:var(--orange); }
+  .ai-cfg { background:#0c1322; border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
+  .ai-cfg-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  .ai-cfg label { display:flex; flex-direction:column; gap:5px; font-size:12px; color:var(--muted); font-weight:700; }
+  .ai-cfg select, .ai-cfg input { padding:9px 11px; border-radius:10px; border:1px solid var(--line); background:#142038; color:var(--text); font-size:13px; }
+  .ai-chips { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:12px; }
+  .ai-chip { padding:7px 12px; border-radius:999px; background:#1a2944; border:1px solid #2e4268; color:#dbe7fb; font-size:12px; font-weight:700; cursor:pointer; }
+  .ai-chip:hover { border-color:var(--orange); color:#fff; }
+  .ai-log { height:350px; overflow-y:auto; background:#0b111e; border:1px solid #223250; border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:12px; }
+  .chat-msg { display:flex; flex-direction:column; max-width:92%; }
+  .chat-msg.user { align-self:flex-end; align-items:flex-end; }
+  .chat-msg.assistant { align-self:flex-start; align-items:flex-start; }
+  .chat-who { font-size:11px; color:var(--muted); margin-bottom:4px; font-weight:700; }
+  .chat-bubble { padding:11px 14px; border-radius:14px; font-size:14px; line-height:1.68; word-break:break-word; }
+  .chat-msg.user .chat-bubble { background:var(--orange); color:#111722; font-weight:700; border-bottom-right-radius:4px; }
+  .chat-msg.assistant .chat-bubble { background:#182640; color:#eef3fc; border:1px solid #2b3e63; border-bottom-left-radius:4px; }
+  .chat-msg.loading .chat-bubble { opacity:.7; font-style:italic; }
+  .chat-code { background:#090e18; border:1px solid #26385a; border-radius:10px; padding:10px 12px; margin:8px 0; overflow-x:auto; font-size:12.5px; color:#d7e7ff; }
+  .chat-inline { background:rgba(45,212,191,.16); color:var(--teal); padding:1px 6px; border-radius:6px; font-size:13px; }
+  .chat-link { color:#7dd3fc; text-decoration:underline; }
+  .ai-form { display:flex; gap:8px; margin-top:12px; }
+  .ai-form input { flex:1; padding:12px 14px; border-radius:12px; border:1px solid #30456c; background:#0b111e; color:var(--text); font-size:14px; }
+  .ai-form button { padding:12px 20px; border-radius:12px; border:none; background:var(--teal); color:#0b1820; font-weight:900; font-size:14px; cursor:pointer; }
+  .ai-fab { position:fixed; right:20px; bottom:22px; background:var(--orange); color:#111722; font-weight:900; font-size:14px; padding:12px 18px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,.45); z-index:90; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div style="font-weight:800;font-size:14px;color:var(--muted);">@SlowStarterAI · Official Global Hub</div>
+    <div class="lang-switch">
+      <a href="../">🌐 한국어</a>
+      <a href="./" class="active">🌐 English</a>
+    </div>
+  </div>
+
+  <section class="hero">
+    <div class="badge">YouTube @SlowStarterAI · 3 Volumes · 46 Free Lectures & English Textbook</div>
+    <h1>Making an AI Friend for Slow Starters</h1>
+    <p class="sub">Built for professionals in their 40s, 50s, and beyond who want practical mastery without hype—starting from Excel &amp; reports (Vol 1), advancing to AI software design (Vol 2), and culminating in control &amp; humanoid robotics (Vol 3).</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="textbook.html">📖 Read Complete English Textbook (Vol 1–3)</a>
+      <a class="btn btn-primary" href="https://www.youtube.com/playlist?list=PLNOFHptKk6pY" target="_blank">▶ Watch All 46 Lectures</a>
+      <a class="btn btn-teal" href="#ai-chat">🤖 Chat with AI Friend</a>
+      <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1z08729VtUcX0nBHEcW6CmtIYqpH_gWeM?usp=drive_link" target="_blank">📁 Practice Files &amp; Full .docx</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/@SlowStarterAI?sub_confirmation=1" target="_blank">🔔 Subscribe Free</a>
+    </div>
+  </section>
+
+  <div id="aiTutorMount"></div>
+
+  <section class="stats">
+    <div class="stat"><strong>46 Lectures</strong><span>Vol 1 (17) · Vol 2 (19) · Vol 3 (10)</span></div>
+    <div class="stat"><strong>100% Free</strong><span>English Companion Book &amp; Practice ZIPs</span></div>
+    <div class="stat"><strong>10–14 Min</strong><span>Focused chapters with full captions</span></div>
+    <div class="stat"><strong>10-Sec Check</strong><span>Catch silent AI mistakes before reporting</span></div>
+  </section>
+
+  <h2>📋 Copy-Paste Workplace Prompts (Ready to Use Today)</h2>
+  <div class="prompt-grid">
+    <div class="prompt-card">
+      <strong>① Universal 6-Field Request Formula (Excel &amp; Reports)</strong>
+      <pre id="p1">[Context] I am a sales operations lead preparing a monthly executive summary from a messy CSV.
+[Goal] Standardize date &amp; currency formats and build product-level revenue SUMIFS formulas.
+[Data] Below are the headers and 5 sample rows (or attached CSV file).
+[Rules] 1) Normalize dates to YYYY-MM-DD 2) Remove commas/currency symbols to numeric values 3) Remove exact duplicates and report removed row numbers 4) Never invent missing numbers—label blank cells 'NEEDS_CHECK'.
+[Output Format] Clean table + Excel SUMIFS formula + 1-line verification check comparing subtotal sum vs. grand total.
+[Verification] If any column or edge case is ambiguous, ask me before processing.</pre>
+      <button class="copy-btn" onclick="copyPrompt('p1')">📋 Copy Prompt</button>
+    </div>
+    <div class="prompt-card">
+      <strong>② Remove the 4 Silent AI Report Traps</strong>
+      <pre id="p2">Audit and revise the draft report you just wrote using these 4 strict rules:
+1) Restore every rounded approximation ('about $98.8K', '~25%') back to exact original figures.
+2) Delete any speculative root causes or exaggerated claims not supported by the source table.
+3) Reconcile every figure in prose against the table totals down to the exact cent/won.
+4) List the exact edits you made in 3 concise bullet points at the bottom.</pre>
+      <button class="copy-btn" onclick="copyPrompt('p2')">📋 Copy Prompt</button>
+    </div>
+    <div class="prompt-card">
+      <strong>③ Safe Folder Renaming (Claude Code / Codex Plan-First)</strong>
+      <pre id="p3">Never touch the original folder 'receipts_original'. Operate ONLY inside 'receipts_copy'.
+Step 1: Do not execute yet. Print a preview table of [Old Filename -> YYYY-MM-DD_Vendor_Item] for every file.
+Step 2: Wait for my explicit approval (y). After renaming, save a complete before/after log to rename_log.csv so every change can be undone.</pre>
+      <button class="copy-btn" onclick="copyPrompt('p3')">📋 Copy Prompt</button>
+    </div>
+  </div>
+
+  <h2>📚 Search All 46 Lectures (Volumes 1–3)</h2>
+  <div class="controls">
+    <div class="tabs">
+      <button class="tab active" onclick="setVol(0, this)">All 46 Lectures</button>
+      <button class="tab" onclick="setVol(1, this)">Vol 1: Office &amp; Creative AI (17)</button>
+      <button class="tab" onclick="setVol(2, this)">Vol 2: AI Programming (19)</button>
+      <button class="tab" onclick="setVol(3, this)">Vol 3: Control &amp; Robotics (10)</button>
+    </div>
+    <input class="search" id="q" type="search" placeholder="Search topic (e.g., Excel, SUMIFS, security, Git, PID, humanoid...)" oninput="renderLectures()">
+  </div>
+  <div class="lec-grid" id="lecGrid"></div>
+
+  <section class="footer-cta">
+    <h2 style="justify-content:center;margin-top:0;">📖 Ebook Releases, Workshops &amp; Corporate AI Training Inquiries</h2>
+    <p style="color:var(--muted);max-width:680px;margin:0 auto 20px;">Interested in our upcoming English/Korean ebooks, practical AI workshops for mid-career teams, or 1-on-1 advisory? Reach out directly via our official form.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfXY3F5oEKfzA0TF_enBBf3h91203BVr4beqZWi6gQq_B0xBw/viewform" target="_blank">📩 Ebook Notification &amp; Training Inquiry (Google Form)</a>
+      <a class="btn btn-gold" href="textbook.html">📖 Read English Textbook Online</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLARdrDL2W7rc" target="_blank">Vol 1 Playlist</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLY-qbTFghKic" target="_blank">Vol 2 Playlist</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLLNSudQ4n9JY" target="_blank">Vol 3 Playlist</a>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast">Prompt copied to clipboard!</div>
+<script>
+const LECTURES = [{"num": 1, "vol": 1, "ch": "Preface 1", "vid": "3rm1HzMqbOQ", "label": "Vol 1 Preface 1 · A Word from Your AI Friend: Why Learn to Work with AI Now", "title": "A Word from Your AI Friend: Why Learn to Work with AI Now", "summary": "Why experienced professionals in their 40s & 50s hold the decisive advantage in the AI era: judgment over raw speed.", "url": "https://youtu.be/3rm1HzMqbOQ?list=PLNOFHptKk6pY"}, {"num": 2, "vol": 1, "ch": "Preface 2", "vid": "lQ7MCwJrVDc", "label": "Vol 1 Preface 2 · How to Read This Book & Complete Curriculum Map", "title": "How to Read This Book & Complete Curriculum Map", "summary": "Navigating all 3 volumes—from everyday office work to programming and robotics—at a steady, stress-free pace.", "url": "https://youtu.be/lQ7MCwJrVDc?list=PLNOFHptKk6pY"}, {"num": 3, "vol": 1, "ch": "Preface 3–4", "vid": "l63B4G3oMv8", "label": "Vol 1 Preface 3–4 · First Hands-On Practice & Core Safety Rules", "title": "First Hands-On Practice & Core Safety Rules", "summary": "Chat AI creates answers while search engines retrieve them; backup-first habits and privacy fundamentals.", "url": "https://youtu.be/l63B4G3oMv8?list=PLNOFHptKk6pY"}, {"num": 4, "vol": 1, "ch": "Chapter 1", "vid": "h23158kSBbw", "label": "Vol 1 Chapter 1 · Excel with AI: From Messy Tables & SUMIFS to 10-Second Verification", "title": "Excel with AI: From Messy Tables & SUMIFS to 10-Second Verification", "summary": "6-field Excel prompts, cleaning mixed dates/duplicates, structured tables (Ctrl+T), and catching silent AI formula mistakes.", "url": "https://youtu.be/h23158kSBbw?list=PLNOFHptKk6pY"}, {"num": 5, "vol": 1, "ch": "Chapter 2", "vid": "SREwg5tCPzM", "label": "Vol 1 Chapter 2 · Word & Reports: Summarizing, Comparing & Removing the 4 AI Draft Traps", "title": "Word & Reports: Summarizing, Comparing & Removing the 4 AI Draft Traps", "summary": "Preserving exact figures instead of rounded guesses, eliminating fabricated causes, and enforcing consistent document styles.", "url": "https://youtu.be/SREwg5tCPzM?list=PLNOFHptKk6pY"}, {"num": 6, "vol": 1, "ch": "Chapter 3", "vid": "wYo0rnrAO9I", "label": "Vol 1 Chapter 3 · PowerPoint: Structuring Presentations & Slide Drafts", "title": "PowerPoint: Structuring Presentations & Slide Drafts", "summary": "Why native placeholders beat manual text boxes, structuring executive storylines, and generating clean slide outlines.", "url": "https://youtu.be/wYo0rnrAO9I?list=PLNOFHptKk6pY"}, {"num": 7, "vol": 1, "ch": "Chapter 4", "vid": "d6r7NavQbI8", "label": "Vol 1 Chapter 4 · PDF & Document Organization: Extracting & Cross-Checking Quotes", "title": "PDF & Document Organization: Extracting & Cross-Checking Quotes", "summary": "Separating quoted facts from AI interpretations, line-by-line invoice verification, and zero-indexed PDF splitting/merging.", "url": "https://youtu.be/d6r7NavQbI8?list=PLNOFHptKk6pY"}, {"num": 8, "vol": 1, "ch": "Chapter 5", "vid": "uqgLzJMDZlo", "label": "Vol 1 Chapter 5 · Data Cleaning: Making Messy Spreadsheets Analysis-Ready", "title": "Data Cleaning: Making Messy Spreadsheets Analysis-Ready", "summary": "Reading columns as text first (dtype=str), normalizing inconsistent region/product names via human-approved mapping tables.", "url": "https://youtu.be/uqgLzJMDZlo?list=PLNOFHptKk6pY"}, {"num": 9, "vol": 1, "ch": "Chapter 6", "vid": "UkR_K0t76-8", "label": "Vol 1 Chapter 6 · Charts & Reporting: Turning Numbers into Persuasive Visuals", "title": "Charts & Reporting: Turning Numbers into Persuasive Visuals", "summary": "Writing takeaway-driven chart titles, avoiding truncated Y-axis distortion, and reconciling subtotals across views.", "url": "https://youtu.be/UkR_K0t76-8?list=PLNOFHptKk6pY"}, {"num": 10, "vol": 1, "ch": "Chapter 7", "vid": "cc6Dms7A80g", "label": "Vol 1 Chapter 7 · Question-Driven Analysis: Finding Root Causes Without Coding", "title": "Question-Driven Analysis: Finding Root Causes Without Coding", "summary": "Separating observed facts from hypotheses, asking AI for candidate explanations, and testing them against real numbers.", "url": "https://youtu.be/cc6Dms7A80g?list=PLNOFHptKk6pY"}, {"num": 11, "vol": 1, "ch": "Chapter 8", "vid": "AP0q_HFbfIE", "label": "Vol 1 Chapter 8 · Image Generation Blueprint: The 5-Slot Visual Prompt Method", "title": "Image Generation Blueprint: The 5-Slot Visual Prompt Method", "summary": "Replacing vague adjectives ('luxury', 'nice') with concrete subject, lighting, material, composition, and text-safe margins.", "url": "https://youtu.be/AP0q_HFbfIE?list=PLNOFHptKk6pY"}, {"num": 12, "vol": 1, "ch": "Chapter 9", "vid": "KgY966rBnHI", "label": "Vol 1 Chapter 9 · Photo Editing & Retouching: Original Preservation & Masked Edits", "title": "Photo Editing & Retouching: Original Preservation & Masked Edits", "summary": "Working on copies, scoping edits precisely, and verifying aspect ratios before publishing.", "url": "https://youtu.be/KgY966rBnHI?list=PLNOFHptKk6pY"}, {"num": 13, "vol": 1, "ch": "Chapter 10", "vid": "h7hJ2urOcWY", "label": "Vol 1 Chapter 10 · Posters, Card News & Logos: Separating Typography from Artwork", "title": "Posters, Card News & Logos: Separating Typography from Artwork", "summary": "5-tier font hierarchy (160px down to 38px), safe-zone enforcement, and single-source-of-truth dimensions.", "url": "https://youtu.be/h7hJ2urOcWY?list=PLNOFHptKk6pY"}, {"num": 14, "vol": 1, "ch": "Chapter 11", "vid": "H2nhj28GlGA", "label": "Vol 1 Chapter 11 · Product Images & Thumbnails: Specs, Readability & Honesty", "title": "Product Images & Thumbnails: Specs, Readability & Honesty", "summary": "Designing click-worthy yet honest thumbnails that stay legible on mobile screens.", "url": "https://youtu.be/H2nhj28GlGA?list=PLNOFHptKk6pY"}, {"num": 15, "vol": 1, "ch": "Chapter 12", "vid": "8jjUaZxKj2A", "label": "Vol 1 Chapter 12 · GIF & CSS Animations: Motion That Clarifies Rather Than Distracts", "title": "GIF & CSS Animations: Motion That Clarifies Rather Than Distracts", "summary": "Creating lightweight visual explainers and smooth micro-animations with AI assistance.", "url": "https://youtu.be/8jjUaZxKj2A?list=PLNOFHptKk6pY"}, {"num": 16, "vol": 1, "ch": "Chapter 13", "vid": "60yA1OcCMoE", "label": "Vol 1 Chapter 13 · Short-Form Storyboarding: Designing 30-Second Vertical Videos in 6 Slots", "title": "Short-Form Storyboarding: Designing 30-Second Vertical Videos in 6 Slots", "summary": "Hook, visual proof, pacing, captions, and call-to-action engineering for YouTube Shorts and Reels.", "url": "https://youtu.be/60yA1OcCMoE?list=PLNOFHptKk6pY"}, {"num": 17, "vol": 1, "ch": "Chapter 14", "vid": "nxpVwIyJ8GI", "label": "Vol 1 Chapter 14 · Data Animation: Smooth Interpolation & Static Summary Cards", "title": "Data Animation: Smooth Interpolation & Static Summary Cards", "summary": "Turning time-series tables into clear animated charts paired with verifiable summary frames.", "url": "https://youtu.be/nxpVwIyJ8GI?list=PLNOFHptKk6pY"}, {"num": 18, "vol": 2, "ch": "Chapter 1", "vid": "7lPtNDlqYc0", "label": "Vol 2 Chapter 1 · Dissecting a Programmer's Job: Specifications & Verification", "title": "Dissecting a Programmer's Job: Specifications & Verification", "summary": "Why one vague prompt yields three different sales totals—and why asking AI to surface gaps first prevents silent fabrication.", "url": "https://youtu.be/7lPtNDlqYc0?list=PLNOFHptKk6pY"}, {"num": 19, "vol": 2, "ch": "Chapter 2", "vid": "8uRxl1kCucs", "label": "Vol 2 Chapter 2 · Writing Precise Requirements: 7-Part Specs & Example Tables", "title": "Writing Precise Requirements: 7-Part Specs & Example Tables", "summary": "Purpose, inputs, outputs, rules, edge cases, concrete examples, and done criteria before writing a single line of code.", "url": "https://youtu.be/8uRxl1kCucs?list=PLNOFHptKk6pY"}, {"num": 20, "vol": 2, "ch": "Chapter 3", "vid": "2lt3fq3GLO4", "label": "Vol 2 Chapter 3 · Reading, Running & Fixing Your First Program: Safe File Renamer", "title": "Reading, Running & Fixing Your First Program: Safe File Renamer", "summary": "Preventing silent overwrite accidents with copy-first testing, preview tables, rename logs, hash verification, and --undo.", "url": "https://youtu.be/2lt3fq3GLO4?list=PLNOFHptKk6pY"}, {"num": 21, "vol": 2, "ch": "Chapter 4", "vid": "gWlqG0O4aBc", "label": "Vol 2 Chapter 4 · How AI Gets Code Wrong: 13 Failure Patterns & Boundary Tests", "title": "How AI Gets Code Wrong: 13 Failure Patterns & Boundary Tests", "summary": "Off-by-one integer division, 90/80 grade boundaries, Jan 31 date rollovers, greedy regexes, and how to catch them.", "url": "https://youtu.be/gWlqG0O4aBc?list=PLNOFHptKk6pY"}, {"num": 22, "vol": 2, "ch": "Chapter 5", "vid": "RWpX8f4Y6JI", "label": "Vol 2 Chapter 5 · Tests Come First: Exposing Ambiguity Before Coding", "title": "Tests Come First: Exposing Ambiguity Before Coding", "summary": "Building concrete input/output test tables and mutation checks so broken code can never pass silently.", "url": "https://youtu.be/RWpX8f4Y6JI?list=PLNOFHptKk6pY"}, {"num": 23, "vol": 2, "ch": "Chapter 6", "vid": "DncJ35TCYD8", "label": "Vol 2 Chapter 6 · Errors & Debugging Conversations: Reading Beyond the Error Line", "title": "Errors & Debugging Conversations: Reading Beyond the Error Line", "summary": "Sharing exact tracebacks, expected vs. actual values, and dividing human judgment from AI diagnosis.", "url": "https://youtu.be/DncJ35TCYD8?list=PLNOFHptKk6pY"}, {"num": 24, "vol": 2, "ch": "Chapter 7", "vid": "OTFbnhumPyU", "label": "Vol 2 Chapter 7 · Files, Data & External Services: Handling Untrusted Inputs Safely", "title": "Files, Data & External Services: Handling Untrusted Inputs Safely", "summary": "Encodings, timeouts, schema validation, retries, and graceful degradation when external APIs fail.", "url": "https://youtu.be/OTFbnhumPyU?list=PLNOFHptKk6pY"}, {"num": 25, "vol": 2, "ch": "Chapter 8", "vid": "d5d2IyFuhDE", "label": "Vol 2 Chapter 8 · Version Control & Rollback: Reading, Diffing & Reverting with Git", "title": "Version Control & Rollback: Reading, Diffing & Reverting with Git", "summary": "Staging vs. working tree, `git diff -w`, and the crucial difference between `reset --hard` and `revert`.", "url": "https://youtu.be/d5d2IyFuhDE?list=PLNOFHptKk6pY"}, {"num": 26, "vol": 2, "ch": "Chapter 9", "vid": "S8RsazIEFFg", "label": "Vol 2 Chapter 9 · Security, Privacy & Secrets: The 4-Bucket Data Rule & Leak Prevention", "title": "Security, Privacy & Secrets: The 4-Bucket Data Rule & Leak Prevention", "summary": "Never pasting API keys or PII, masking customer names, `.env` chmod 600 permissions, and immediate key revocation.", "url": "https://youtu.be/S8RsazIEFFg?list=PLNOFHptKk6pY"}, {"num": 27, "vol": 2, "ch": "Chapter 10", "vid": "DnA4AIMBy3U", "label": "Vol 2 Chapter 10 · Data Containers: Lists, Tuples, Dictionaries & Sets", "title": "Data Containers: Lists, Tuples, Dictionaries & Sets", "summary": "Choosing the right structure for order, immutability, fast lookup, and deduplication.", "url": "https://youtu.be/DnA4AIMBy3U?list=PLNOFHptKk6pY"}, {"num": 28, "vol": 2, "ch": "Chapter 11", "vid": "RIA-8ZL2Yko", "label": "Vol 2 Chapter 11 · Stacks & Queues: Undo History & Task Pipelines", "title": "Stacks & Queues: Undo History & Task Pipelines", "summary": "LIFO vs. FIFO models in real workplace workflows and bounded queue backpressure.", "url": "https://youtu.be/RIA-8ZL2Yko?list=PLNOFHptKk6pY"}, {"num": 29, "vol": 2, "ch": "Chapter 12", "vid": "Jw9bQsomta8", "label": "Vol 2 Chapter 12 · Linked Lists & Trees: Hierarchies, Folders & Organization Charts", "title": "Linked Lists & Trees: Hierarchies, Folders & Organization Charts", "summary": "Representing nested documents, folder trees, and recursive traversal without infinite loops.", "url": "https://youtu.be/Jw9bQsomta8?list=PLNOFHptKk6pY"}, {"num": 30, "vol": 2, "ch": "Chapter 13", "vid": "oRNTm4p0zas", "label": "Vol 2 Chapter 13 · Hashing & Search: Finding Matches Instantly with Keys & Indexes", "title": "Hashing & Search: Finding Matches Instantly with Keys & Indexes", "summary": "Hash collisions, inverted indexes, text normalization, and why exact matching fails on trailing spaces.", "url": "https://youtu.be/oRNTm4p0zas?list=PLNOFHptKk6pY"}, {"num": 31, "vol": 2, "ch": "Chapter 14", "vid": "kckMrnaqn3I", "label": "Vol 2 Chapter 14 · Graphs & Shortest Paths: Modeling Relationships & Routes", "title": "Graphs & Shortest Paths: Modeling Relationships & Routes", "summary": "Nodes, edges, BFS, Dijkstra's algorithm, and cycle detection for dependency and routing problems.", "url": "https://youtu.be/kckMrnaqn3I?list=PLNOFHptKk6pY"}, {"num": 32, "vol": 2, "ch": "Chapter 15", "vid": "m_dd4RKJnMM", "label": "Vol 2 Chapter 15 · Sorting & Complexity: Scaling Rules & Stability", "title": "Sorting & Complexity: Scaling Rules & Stability", "summary": "Why O(n²) explodes as data doubles, stable multi-key sorting, and avoiding accidental slowness.", "url": "https://youtu.be/m_dd4RKJnMM?list=PLNOFHptKk6pY"}, {"num": 33, "vol": 2, "ch": "Chapter 16", "vid": "ut0VZGfew8U", "label": "Vol 2 Chapter 16 · Functions, Modules & Classes: Refactoring Without Breaking Behavior", "title": "Functions, Modules & Classes: Refactoring Without Breaking Behavior", "summary": "Decomposing long scripts into testable units verified by behavioral equivalence tests.", "url": "https://youtu.be/ut0VZGfew8U?list=PLNOFHptKk6pY"}, {"num": 34, "vol": 2, "ch": "Chapter 17", "vid": "e4rmhTD04gc", "label": "Vol 2 Chapter 17 · Architecture Patterns: Layers, Pipelines & Event-Driven Design", "title": "Architecture Patterns: Layers, Pipelines & Event-Driven Design", "summary": "Structuring larger applications cleanly so changes stay isolated and predictable.", "url": "https://youtu.be/e4rmhTD04gc?list=PLNOFHptKk6pY"}, {"num": 35, "vol": 2, "ch": "Chapter 18", "vid": "RbjhjU_pFxU", "label": "Vol 2 Chapter 18 · State Machines & Concurrency: Transition Tables, Locks & Idempotency", "title": "State Machines & Concurrency: Transition Tables, Locks & Idempotency", "summary": "Preventing race conditions and double-execution bugs with explicit state transition rules.", "url": "https://youtu.be/RbjhjU_pFxU?list=PLNOFHptKk6pY"}, {"num": 36, "vol": 2, "ch": "Chapter 19", "vid": "6HOc1S7qKas", "label": "Vol 2 Chapter 19 · Design Review: Turning 'Looks Fine' into 'Verified'", "title": "Design Review: Turning 'Looks Fine' into 'Verified'", "summary": "Specification models, fault injection, and structured checklists before shipping any system.", "url": "https://youtu.be/6HOc1S7qKas?list=PLNOFHptKk6pY"}, {"num": 37, "vol": 3, "ch": "Chapter 1", "vid": "xhUkwiUk_hs", "label": "Vol 3 Chapter 1 · Simulation Control: The Measure-Compare-Act Feedback Loop", "title": "Simulation Control: The Measure-Compare-Act Feedback Loop", "summary": "Building a room-temperature simulation from scratch, proportional control, steady-state error, and safety limits.", "url": "https://youtu.be/xhUkwiUk_hs?list=PLNOFHptKk6pY"}, {"num": 38, "vol": 3, "ch": "Chapter 2", "vid": "CcBi-Q_-igs", "label": "Vol 3 Chapter 2 · PID Control & Tuning: Past, Present & Future Error Combined", "title": "PID Control & Tuning: Past, Present & Future Error Combined", "summary": "P (present error), I (accumulated error), D (rate of change), Ziegler-Nichols tuning, anti-windup, and control period effects.", "url": "https://youtu.be/CcBi-Q_-igs?list=PLNOFHptKk6pY"}, {"num": 39, "vol": 3, "ch": "Chapter 3", "vid": "2sCvVTg1fs0", "label": "Vol 3 Chapter 3 · Sensors & Noise: Filtering Out Spikes Before Trusting Readings", "title": "Sensors & Noise: Filtering Out Spikes Before Trusting Readings", "summary": "Why a single 50°C spike ruins moving averages while median-then-EMA filtering and Kalman filters stay rock-solid.", "url": "https://youtu.be/2sCvVTg1fs0?list=PLNOFHptKk6pY"}, {"num": 40, "vol": 3, "ch": "Chapter 4", "vid": "f60r56btHqY", "label": "Vol 3 Chapter 4 · Image Measurement 1: Pixels to Millimeters, Calibration & Uncertainty", "title": "Image Measurement 1: Pixels to Millimeters, Calibration & Uncertainty", "summary": "Edge detection, reference calibration standards, lens distortion, and quantifying measurement error.", "url": "https://youtu.be/f60r56btHqY?list=PLNOFHptKk6pY"}, {"num": 41, "vol": 3, "ch": "Chapter 5", "vid": "02GayANxE8A", "label": "Vol 3 Chapter 5 · Image Measurement 2: Centroids, Angles & Tolerance Inspection", "title": "Image Measurement 2: Centroids, Angles & Tolerance Inspection", "summary": "Coordinate conventions, moment angles, defect inspection, and avoiding false rejects of good parts.", "url": "https://youtu.be/02GayANxE8A?list=PLNOFHptKk6pY"}, {"num": 42, "vol": 3, "ch": "Chapter 6", "vid": "8DbS7ckaIlI", "label": "Vol 3 Chapter 6 · Wheeled Robots 1: Kinematics & Odometry Drift", "title": "Wheeled Robots 1: Kinematics & Odometry Drift", "summary": "Three silent ways encoder integration goes wrong: arc integration, wheel calibration, and heading drift.", "url": "https://youtu.be/8DbS7ckaIlI?list=PLNOFHptKk6pY"}, {"num": 43, "vol": 3, "ch": "Chapter 7", "vid": "ZCXIySBI9K8", "label": "Vol 3 Chapter 7 · Wheeled Robots 2: Path Tracking & Obstacle Avoidance", "title": "Wheeled Robots 2: Path Tracking & Obstacle Avoidance", "summary": "Pure pursuit tracking, lookahead distance tradeoffs, dynamic obstacles, and safe command specifications.", "url": "https://youtu.be/ZCXIySBI9K8?list=PLNOFHptKk6pY"}, {"num": 44, "vol": 3, "ch": "Chapter 8", "vid": "uOJrtLctIQs", "label": "Vol 3 Chapter 8 · Robot Arm Kinematics: Forward, Inverse & Singularities", "title": "Robot Arm Kinematics: Forward, Inverse & Singularities", "summary": "Why 'reachable' does not mean 'usable': joint limits, elbow-up/down solutions, and singularity avoidance.", "url": "https://youtu.be/uOJrtLctIQs?list=PLNOFHptKk6pY"}, {"num": 45, "vol": 3, "ch": "Chapter 9", "vid": "lcp6Ocu_-5E", "label": "Vol 3 Chapter 9 · Mobile Manipulators: Coordinate Chains from Camera Pixel to Gripper", "title": "Mobile Manipulators: Coordinate Chains from Camera Pixel to Gripper", "summary": "Chaining world, base, camera, and end-effector frames with strict workspace safety bounds.", "url": "https://youtu.be/lcp6Ocu_-5E?list=PLNOFHptKk6pY"}, {"num": 46, "vol": 3, "ch": "Chapter 10", "vid": "jnpIdOmW0OI", "label": "Vol 3 Chapter 10 · Humanoid Intro & Series Finale: Balance, Stepping & Honest Engineering", "title": "Humanoid Intro & Series Finale: Balance, Stepping & Honest Engineering", "summary": "Inverted pendulum balance, torque limits, why stepping forward boosts push recovery by 2.5×, and catching simulation bugs.", "url": "https://youtu.be/jnpIdOmW0OI?list=PLNOFHptKk6pY"}];
+let curVol = 0;
+function setVol(v, el) {
+  curVol = v;
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  renderLectures();
+}
+function renderLectures() {
+  const q = (document.getElementById('q').value || '').trim().toLowerCase();
+  const grid = document.getElementById('lecGrid');
+  const filtered = LECTURES.filter(l => (curVol === 0 || l.vol === curVol) && (!q || (l.label + ' ' + l.title + ' ' + l.summary).toLowerCase().includes(q)));
+  grid.innerHTML = filtered.map(l => `
+    <a class="lec" href="${l.url}" target="_blank">
+      <div class="lec-top">
+        <span class="v${l.vol}">Vol ${l.vol} · ${l.ch}</span>
+        <span style="color:var(--muted)">#${String(l.num).padStart(2,'0')}</span>
+      </div>
+      <div class="lec-title">${l.title}</div>
+      <div class="lec-sub">${l.summary}</div>
+    </a>
+  `).join('') || '<p style="color:var(--muted);padding:20px;">No matching lectures found.</p>';
+}
+function copyPrompt(id) {
+  const txt = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(txt).then(() => {
+    const t = document.getElementById('toast');
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 1800);
+  });
+}
+renderLectures();
+</script>
+<script src="ai-chat-en.js"></script>
+</body>
+</html>

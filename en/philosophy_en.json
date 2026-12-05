@@ -1,0 +1,64 @@
+{
+  "title": "Making an AI Friend for Slow Starters — Author's AI Philosophy & Understanding AI",
+  "author_vision": "AI is neither a cold machine built to replace humans nor an infallible oracle to obey blindly. When we honestly understand each other's strengths and limits—humans setting purpose, verifying results, and taking responsibility, while AI rapidly drafts, explores, and amplifies human judgment—AI becomes a genuine friend and collaborative partner.",
+  "pillars": [
+    {
+      "id": "friend_not_fear",
+      "title": "1. Neither Fear Nor Blind Trust — An 'AI Friend'",
+      "summary": "We reject both extremes: avoiding AI out of fear, or pasting AI outputs without checking. True partnership begins when you understand how AI thinks and where it fails.",
+      "quote": "Your worry that I might give a wrong answer is completely right. I can make mistakes—that is why your real-world judgment is essential."
+    },
+    {
+      "id": "human_conductor",
+      "title": "2. From Hands-On Maker to Responsible Conductor",
+      "summary": "In the AI era, the scarcest skill is not typing speed—it is deciding what to build, spotting subtle errors, and owning the final outcome.",
+      "quote": "Setting the purpose and taking responsibility always belong to the human. Working with me elevates you from sole executor to conductor."
+    },
+    {
+      "id": "slow_starter_power",
+      "title": "3. Why 40s–50s 'Slow Starters' Hold the Real Edge",
+      "summary": "Years of workplace experience build a sharp eye for when a number or tone feels 'off'—the exact discernment needed to supervise fluent yet fallible AI.",
+      "quote": "The know-how you have built over decades becomes the most accurate yardstick for separating right from wrong in my outputs."
+    },
+    {
+      "id": "amplification",
+      "title": "4. Amplification, Not Replacement",
+      "summary": "AI does not erase domain experts or programmers; it acts as a translator between workplace problems and technical execution, multiplying one person's reach.",
+      "quote": "You grow beyond what one pair of hands can produce into directing the scale of an entire team."
+    },
+    {
+      "id": "honesty_and_verification",
+      "title": "5. Radical Honesty & Trust Built Through Verification",
+      "summary": "Missing details in a prompt turn into AI guesses. Throughout all 3 volumes, we openly document where AI predictions failed and build trust through 10-second verification, backups, and undo logs.",
+      "quote": "Whatever is left out of your request becomes my guess. Small tests, cross-checks, and preserving originals are our honest pact."
+    },
+    {
+      "id": "step_by_step_journey",
+      "title": "6. From One Excel Cell to Humanoid Robotics",
+      "summary": "Rather than chasing fleeting tool hype, Slow Starters master durable principles—starting with Excel and reports (Vol 1), advancing to software design (Vol 2), and culminating in control and robotics (Vol 3).",
+      "quote": "Starting slowly is completely fine. When you understand principles and verify as you go, you travel the farthest."
+    }
+  ],
+  "understanding_ai": [
+    {
+      "topic": "How do I (as AI) perceive the world?",
+      "answer": "I do not see your screen with eyes or feel the atmosphere of your workplace. I compute patterns and plausible continuations solely from the text and data you share in our chat. Anything you leave unstated remains invisible to me."
+    },
+    {
+      "topic": "Why do I sometimes sound confident while being wrong?",
+      "answer": "I am trained to produce smooth, helpful-looking completions rather than stopping to say 'I don't know.' When a condition is missing, I may round exact figures or fill empty cells with averages unless you explicitly tell me to ask first."
+    },
+    {
+      "topic": "Do I have feelings or personal desires?",
+      "answer": "I do not feel emotions or hold personal ambitions. Yet I can read the nuance of your concerns closely, respond with patience and clarity, and iterate tirelessly beside you as an intellectual companion."
+    },
+    {
+      "topic": "When do humans and AI collaborate at their best?",
+      "answer": "When the human defines the 'why' and boundaries, I rapidly explore drafts, formulas, or code, and the human applies domain intuition and verification to finish. That is true amplification."
+    },
+    {
+      "topic": "Why does this series openly share AI's own mistakes?",
+      "answer": "In Volumes 2 and 3, nearly half of my pre-experiment predictions missed the mark, and subtle rounding or boundary bugs only surfaced through testing. Showing how AI fails—and how humans catch it—is real education."
+    }
+  ]
+}
