@@ -223,7 +223,7 @@ ${selfTxt}
 
     if (cfg.provider === "gemini") {
       if (!cfg.apiKey) throw new Error("Google Gemini API 키를 ⚙️ LLM 연결에서 먼저 입력해 주세요.");
-      const model = cfg.model || "gemini-2.5-flash";
+      const model = cfg.model || "gemini-flash-latest";
       const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(cfg.apiKey)}`;
       const contents = recent.map(m => ({
         role: m.role === "assistant" ? "model" : "user",
@@ -309,7 +309,7 @@ ${selfTxt}
     if (!badge) return;
     const labels = {
       builtin: "내장 사상·46강 AI 도우미 (즉시 무료)",
-      gemini: `Google Gemini 실시간 대화 (${cfg.model || "gemini-2.5-flash"})`,
+      gemini: `Google Gemini 실시간 대화 (${cfg.model || "gemini-flash-latest"})`,
       groq: `Groq 실시간 대화 (${cfg.model || "llama-3.3-70b-versatile"})`,
       openai: `OpenAI 실시간 대화 (${cfg.model || "gpt-4o-mini"})`,
       proxy: "Cloudflare Worker 실시간 LLM 연결됨",
@@ -385,7 +385,7 @@ ${selfTxt}
             <label>대화 엔진 선택
               <select id="aiProvSel">
                 <option value="builtin">내장 사상·46강 AI 도우미 (키 없이 즉시 무료)</option>
-                <option value="gemini">Google Gemini API (무료 키 — gemini-2.5-flash)</option>
+                <option value="gemini">Google Gemini API (무료 키 — gemini-flash-latest)</option>
                 <option value="groq">Groq API (무료 키 — llama-3.3-70b-versatile)</option>
                 <option value="openai">OpenAI API (gpt-4o-mini)</option>
                 <option value="proxy">Cloudflare Worker 프록시 URL</option>
@@ -398,7 +398,7 @@ ${selfTxt}
               <input id="aiProxyInput" type="url" placeholder="https://slowstarter-llm.yourname.workers.dev">
             </label>
             <label>모델명 (비우면 추천 무료 기본 모델 사용)
-              <input id="aiModelInput" type="text" placeholder="예: gemini-2.5-flash / llama-3.3-70b-versatile">
+              <input id="aiModelInput" type="text" placeholder="예: gemini-flash-latest / llama-3.3-70b-versatile">
             </label>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-top:10px;">

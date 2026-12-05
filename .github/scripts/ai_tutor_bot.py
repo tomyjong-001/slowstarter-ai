@@ -30,27 +30,33 @@ def gh_api(method, url, token, payload=None):
 
 
 def call_gemini(api_key, sys_prompt, messages):
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    models = [os.environ.get("GEMINI_MODEL", "gemini-flash-latest"), "gemini-3.5-flash-lite"]
     contents = [
         {"role": "model" if m["role"] == "assistant" else "user", "parts": [{"text": m["content"]}]}
         for m in messages
         if m["role"] != "system"
     ]
-    req = urllib.request.Request(
-        url,
-        data=json.dumps({
-            "systemInstruction": {"parts": [{"text": sys_prompt}]},
-            "contents": contents,
-            "generationConfig": {"temperature": 0.7, "maxOutputTokens": 1500},
-        }, ensure_ascii=False).encode("utf-8"),
-        headers={"Content-Type": "application/json; charset=utf-8"},
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=60) as r:
-        data = json.load(r)
-    reply = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-    return reply, f"Google Gemini ({model})"
+    last_err = None
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+        req = urllib.request.Request(
+            url,
+            data=json.dumps({
+                "systemInstruction": {"parts": [{"text": sys_prompt}]},
+                "contents": contents,
+                "generationConfig": {"temperature": 0.7, "maxOutputTokens": 1500},
+            }, ensure_ascii=False).encode("utf-8"),
+            headers={"Content-Type": "application/json; charset=utf-8"},
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.load(r)
+            reply = "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
+            return reply, f"Google Gemini ({model})"
+        except Exception as e:
+            last_err = e
+    raise last_err
 
 
 def call_openai_compat(base_url, api_key, model, messages):
