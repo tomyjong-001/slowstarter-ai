@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スロースターターのためのAI友達づくり | 全46講無料・日本語ガイド＆AIチャット</title>
+<meta name="description" content="40・50代のビジネスパーソンと初心者向け、Excel・報告書・プログラミング・ロボット制御まで全3巻46講の無料AI講義＆日本語教材ハブ(@SlowStarterAI)。">
+<link rel="alternate" hreflang="ko" href="https://tomyjong-001.github.io/slowstarter-ai/">
+<link rel="alternate" hreflang="en" href="https://tomyjong-001.github.io/slowstarter-ai/en/">
+<link rel="alternate" hreflang="ja" href="https://tomyjong-001.github.io/slowstarter-ai/ja/">
+<link rel="alternate" hreflang="de" href="https://tomyjong-001.github.io/slowstarter-ai/de/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tomyjong-001.github.io/slowstarter-ai/ja/">
+<meta property="og:title" content="スロースターターのためのAI友達づくり | 全46講無料・日本語ガイド＆AIチャット">
+<meta property="og:description" content="40・50代のビジネスパーソンと初心者向け、Excel・報告書・プログラミング・ロボット制御まで全3巻46講の無料AI講義＆日本語教材ハブ(@SlowStarterAI)。">
+<meta property="og:image" content="https://tomyjong-001.github.io/slowstarter-ai/og-banner.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23f58243'/><text x='50' y='67' font-size='52' text-anchor='middle' fill='%23111722' font-weight='bold'>AI</text></svg>">
+<style>
+  :root {
+    --bg:#0d1321; --card:#162033; --line:#2b3b5b;
+    --text:#f3f6fb; --muted:#9fb0cc; --orange:#f58243; --teal:#2dd4bf; --gold:#fbbf24; --green:#34d399;
+  }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans", sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1080px; margin:0 auto; padding:20px 18px 80px; }
+  .topbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; flex-wrap:wrap; gap:10px; }
+  .lang-switch { display:inline-flex; gap:6px; background:var(--card); border:1px solid var(--line); padding:4px; border-radius:12px; font-size:13px; font-weight:800; }
+  .lang-switch a { padding:6px 12px; border-radius:9px; color:var(--muted); }
+  .lang-switch a.active { background:var(--orange); color:#111722; }
+  .hero { background:linear-gradient(135deg,#142038 0%,#1d2b49 55%,#142a32 100%); border:1px solid var(--line); border-radius:24px; padding:42px 28px; text-align:center; }
+  .badge { display:inline-block; padding:6px 16px; border-radius:999px; background:rgba(245,130,67,.14); border:1px solid var(--orange); color:#ffba8a; font-weight:700; font-size:14px; margin-bottom:16px; }
+  h1 { font-size:clamp(28px,4.5vw,44px); font-weight:900; letter-spacing:-0.02em; margin-bottom:12px; }
+  .sub { color:var(--muted); font-size:clamp(15px,2.1vw,18px); max-width:760px; margin:0 auto 26px; }
+  .cta-row { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:13px 20px; border-radius:14px; font-weight:800; font-size:15px; transition:transform .15s,opacity .15s; cursor:pointer; border:none; }
+  .btn:hover { transform:translateY(-2px); opacity:.95; }
+  .btn-primary { background:var(--orange); color:#111722; }
+  .btn-teal { background:var(--teal); color:#0c1820; }
+  .btn-gold { background:var(--gold); color:#141a24; }
+  .btn-outline { background:rgba(255,255,255,.06); color:var(--text); border:1px solid var(--line); }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:24px 0 36px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; text-align:center; }
+  .stat strong { display:block; font-size:25px; color:var(--teal); }
+  .stat span { font-size:13px; color:var(--muted); }
+  h2 { font-size:23px; font-weight:800; margin:38px 0 14px; display:flex; align-items:center; gap:10px; }
+  .prompt-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+  .prompt-card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+  .prompt-card pre { white-space:pre-wrap; font-family:inherit; font-size:13px; color:#d7e3f5; background:#0b111e; padding:12px; border-radius:10px; border:1px solid #22304c; max-height:190px; overflow:auto; }
+  .copy-btn { align-self:flex-start; background:var(--gold); color:#151a24; border:none; border-radius:10px; padding:8px 14px; font-weight:800; font-size:13px; cursor:pointer; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; align-items:center; }
+  .tabs { display:flex; flex-wrap:wrap; gap:8px; }
+  .tab { padding:9px 15px; border-radius:12px; background:var(--card); border:1px solid var(--line); color:var(--muted); font-weight:700; font-size:14px; cursor:pointer; }
+  .tab.active { background:var(--orange); color:#111722; border-color:var(--orange); }
+  .search { flex:1; min-width:220px; padding:10px 14px; border-radius:12px; border:1px solid var(--line); background:var(--card); color:var(--text); font-size:14px; }
+  .lec-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:12px; }
+  .lec { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; display:flex; flex-direction:column; gap:6px; transition:border-color .15s,transform .15s; }
+  .lec:hover { border-color:var(--teal); transform:translateY(-2px); }
+  .lec-top { display:flex; justify-content:space-between; align-items:center; font-size:12px; font-weight:800; }
+  .v1 { color:var(--orange); } .v2 { color:var(--teal); } .v3 { color:var(--gold); }
+  .lec-title { font-size:15px; font-weight:700; color:var(--text); }
+  .lec-sub { font-size:12.5px; color:var(--muted); }
+  .footer-cta { margin-top:44px; background:linear-gradient(135deg,#1f2940,#251d3a); border:1px solid var(--orange); border-radius:20px; padding:28px 22px; text-align:center; }
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--green); color:#0b1a14; padding:10px 20px; border-radius:999px; font-weight:800; font-size:14px; opacity:0; pointer-events:none; transition:opacity .2s; z-index:99; }
+  .toast.show { opacity:1; }
+  /* Philosophy Cards + AI Friend Chat */
+  .phil-section { margin:28px 0 18px; }
+  .phil-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:12px; }
+  .phil-card { text-align:left; background:linear-gradient(145deg,#18243c,#131d32); border:1px solid #2b3f66; border-radius:16px; padding:16px; color:var(--text); cursor:pointer; transition:border-color .15s,transform .15s; }
+  .phil-card:hover { border-color:var(--orange); transform:translateY(-2px); }
+  .phil-title { font-size:14px; font-weight:800; color:#ffbe8d; margin-bottom:6px; }
+  .phil-quote { font-size:12.5px; color:#c8d7ef; line-height:1.55; }
+  .ai-box { margin:14px 0 34px; background:linear-gradient(180deg,#152138,#111a2d); border:1.5px solid var(--teal); border-radius:22px; padding:20px; box-shadow:0 12px 32px rgba(0,0,0,.32); }
+  .ai-head { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+  .ai-badge { font-size:12px; font-weight:800; padding:4px 11px; border-radius:999px; background:rgba(45,212,191,.16); color:var(--teal); border:1px solid rgba(45,212,191,.45); }
+  .ai-mini-btn { display:inline-flex; align-items:center; gap:6px; padding:7px 12px; border-radius:10px; font-size:12px; font-weight:800; background:rgba(255,255,255,.07); color:var(--text); border:1px solid var(--line); cursor:pointer; }
+  .ai-mini-btn.accent { background:var(--orange); color:#111722; border-color:var(--orange); }
+  .ai-cfg { background:#0c1322; border:1px solid var(--line); border-radius:14px; padding:14px; margin-bottom:14px; }
+  .ai-cfg-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+  .ai-cfg label { display:flex; flex-direction:column; gap:5px; font-size:12px; color:var(--muted); font-weight:700; }
+  .ai-cfg select, .ai-cfg input { padding:9px 11px; border-radius:10px; border:1px solid var(--line); background:#142038; color:var(--text); font-size:13px; }
+  .ai-chips { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:12px; }
+  .ai-chip { padding:7px 12px; border-radius:999px; background:#1a2944; border:1px solid #2e4268; color:#dbe7fb; font-size:12px; font-weight:700; cursor:pointer; }
+  .ai-chip:hover { border-color:var(--orange); color:#fff; }
+  .ai-log { height:350px; overflow-y:auto; background:#0b111e; border:1px solid #223250; border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:12px; }
+  .chat-msg { display:flex; flex-direction:column; max-width:92%; }
+  .chat-msg.user { align-self:flex-end; align-items:flex-end; }
+  .chat-msg.assistant { align-self:flex-start; align-items:flex-start; }
+  .chat-who { font-size:11px; color:var(--muted); margin-bottom:4px; font-weight:700; }
+  .chat-bubble { padding:11px 14px; border-radius:14px; font-size:14px; line-height:1.68; word-break:break-word; }
+  .chat-msg.user .chat-bubble { background:var(--orange); color:#111722; font-weight:700; border-bottom-right-radius:4px; }
+  .chat-msg.assistant .chat-bubble { background:#182640; color:#eef3fc; border:1px solid #2b3e63; border-bottom-left-radius:4px; }
+  .chat-msg.loading .chat-bubble { opacity:.7; font-style:italic; }
+  .chat-code { background:#090e18; border:1px solid #26385a; border-radius:10px; padding:10px 12px; margin:8px 0; overflow-x:auto; font-size:12.5px; color:#d7e7ff; }
+  .chat-inline { background:rgba(45,212,191,.16); color:var(--teal); padding:1px 6px; border-radius:6px; font-size:13px; }
+  .chat-link { color:#7dd3fc; text-decoration:underline; }
+  .ai-form { display:flex; gap:8px; margin-top:12px; }
+  .ai-form input { flex:1; padding:12px 14px; border-radius:12px; border:1px solid #30456c; background:#0b111e; color:var(--text); font-size:14px; }
+  .ai-form button { padding:12px 20px; border-radius:12px; border:none; background:var(--teal); color:#0b1820; font-weight:900; font-size:14px; cursor:pointer; }
+  .ai-fab { position:fixed; right:20px; bottom:22px; background:var(--orange); color:#111722; font-weight:900; font-size:14px; padding:12px 18px; border-radius:999px; box-shadow:0 8px 24px rgba(0,0,0,.45); z-index:90; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div style="font-weight:800;font-size:14px;color:var(--muted);">@SlowStarterAI · 公式日本語ハブ</div>
+    <div class="lang-switch"><a href="../">🌐 한국어</a><a href="../en/">English</a><a href="./" class="active">日本語</a><a href="../de/">Deutsch</a></div>
+  </div>
+  <section class="hero">
+    <div class="badge">YouTube @SlowStarterAI · 全3巻46講 · 無料講義＆日本語ガイド</div>
+    <h1>スロースターターのためのAI友達づくり</h1>
+    <p class="sub">プログラミング未経験の40・50代ビジネスパーソンのための実践AI講座。Excel・文書自動化（第1巻）からAIプログラミング設計（第2巻）、制御・ロボット入門（第3巻）まで完全無料で学べます。</p>
+    <div class="cta-row">
+      <a class="btn btn-gold" href="textbook.html">📖 日本語版コンパクト教材を読む（全46章）</a>
+      <a class="btn btn-primary" href="https://www.youtube.com/playlist?list=PLNOFHptKk6pY" target="_blank">▶ 全46講を順番に見る</a>
+      <a class="btn btn-teal" href="#ai-chat">🤖 AI友達と対話する</a>
+      <a class="btn btn-outline" href="https://drive.google.com/drive/folders/1z08729VtUcX0nBHEcW6CmtIYqpH_gWeM?usp=drive_link" target="_blank">📁 練習ファイル＆原本教材(.docx)</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/@SlowStarterAI?sub_confirmation=1" target="_blank">🔔 無料チャンネル登録</a>
+    </div>
+  </section>
+
+  <div id="aiTutorMount"></div>
+  <section class="stats"><div class="stat"><strong>全46講完結</strong><span>第1巻 17講 · 第2巻 19講 · 第3巻 10講</span></div><div class="stat"><strong>100%無料</strong><span>日本語ガイド教材＆実習ZIP公開</span></div><div class="stat"><strong>10〜14分</strong><span>通勤時間に見やすい多言語字幕対応</span></div><div class="stat"><strong>10秒検算</strong><span>AIの静かなミスを見抜く実務力</span></div></section>
+
+  <h2>📋 今日の業務にそのまま使える実務プロンプト3選</h2>
+  <div class="prompt-grid"><div class="prompt-card"><strong>① 万能「リクエスト6項目」公式（Excel・報告書）</strong><pre id="p1">[状況] 営業管理の担当者です。毎月の乱雑な売上CSVから月次報告表を作成します。
+[目的] 日付・金額の形式を統一し、製品別の売上合計SUMIFS数式を作りたいです。
+[資料] 以下はヘッダーとサンプル5行です（またはCSV添付）。
+[ルール] 1) 日付はYYYY-MM-DD統一 2) カンマや円記号を除去し数値化 3) 完全重複行を除外し行番号を報告 4) 欠損値は推測せず「要確認」と表示
+[出力形式] 整理後の表 ＋ Excel SUMIFS数式 ＋ 全体合計と照合する検算式1行
+[確認方法] 曖昧な点があれば作業前に質問してください。</pre><button class="copy-btn" onclick="copyPrompt('p1')">📋 プロンプトをコピー</button></div><div class="prompt-card"><strong>② AI報告書ドラフトの「4つの罠」を除去する指示文</strong><pre id="p2">先ほど作成した報告書ドラフトを以下の4基準で自己点検・修正してください。
+1) 原文の正確な数値を「約〜万円」「約〜%」と丸めた箇所はすべて正確な数値に戻すこと
+2) 元データにない原因推測や誇張表現を削除すること
+3) 表の合計値と本文中の数字が1円もズレないよう照合すること
+4) 修正した内容を末尾に3行で報告すること</pre><button class="copy-btn" onclick="copyPrompt('p2')">📋 プロンプトをコピー</button></div><div class="prompt-card"><strong>③ Claude Code / Codex 安全フォルダ整理（計画先出し）</strong><pre id="p3">原本フォルダ「receipts_original」には絶対に触れず、コピー先「receipts_copy」のみを対象にしてください。
+ステップ1：まだ実行せず、全ファイルの［旧ファイル名 → YYYY-MM-DD_取引先_項目］のプレビュー表だけ出力してください。
+ステップ2：私が承認(y)してから変更を実行し、復元用ログをrename_log.csvに保存してください。</pre><button class="copy-btn" onclick="copyPrompt('p3')">📋 プロンプトをコピー</button></div></div>
+
+  <h2>📚 全46講カリキュラム検索（第1巻〜第3巻）</h2>
+  <div class="controls">
+    <div class="tabs"><button class="tab active" onclick="setVol(0, this)">全46講</button><button class="tab" onclick="setVol(1, this)">第1巻 事務自動化 (17)</button><button class="tab" onclick="setVol(2, this)">第2巻 プログラミング (19)</button><button class="tab" onclick="setVol(3, this)">第3巻 制御・ロボット (10)</button></div>
+    <input class="search" id="q" type="search" placeholder="キーワード検索（例：Excel、検算、セキュリティ、Git、PID、ロボット...）" oninput="renderLectures()">
+  </div>
+  <div class="lec-grid" id="lecGrid"></div>
+
+  <section class="footer-cta">
+    <h2 style="justify-content:center;margin-top:0;">📖 電子書籍リリース通知・企業研修・AI実務講演のお問い合わせ</h2>
+    <p style="color:var(--muted);max-width:680px;margin:0 auto 20px;">40・50代社員向けAI実務ワークショップ、電子書籍（日・英・独・韓）の案内、個別相談は公式フォームよりお気軽にご連絡ください。</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfXY3F5oEKfzA0TF_enBBf3h91203BVr4beqZWi6gQq_B0xBw/viewform" target="_blank">📩 電子書籍通知・講演お問い合わせ（Googleフォーム）</a>
+      <a class="btn btn-gold" href="textbook.html">📖 日本語教材をオンラインで読む</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLARdrDL2W7rc" target="_blank">第1巻プレイリスト</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLY-qbTFghKic" target="_blank">第2巻プレイリスト</a>
+      <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLLNSudQ4n9JY" target="_blank">第3巻プレイリスト</a>
+    </div>
+  </section>
+</div>
+<div class="toast" id="toast">プロンプトをクリップボードにコピーしました！</div>
+<script>
+const LECTURES = [{"num": 1, "vol": 1, "ch": "序文 1", "vid": "3rm1HzMqbOQ", "label": "Vol 1 序文 1 · AIの友人からのメッセージ：なぜ今、AIとの協働を学ぶべきなのか", "title": "AIの友人からのメッセージ：なぜ今、AIとの協働を学ぶべきなのか", "summary": "40代・50代の実務経験豊富なプロフェッショナルがAI時代に決定的な優位性を持つ理由、すなわち単なる作業速度を凌駕する「判断力」の価値について解説します。", "url": "https://youtu.be/3rm1HzMqbOQ?list=PLNOFHptKk6pY"}, {"num": 2, "vol": 1, "ch": "序文 2", "vid": "lQ7MCwJrVDc", "label": "Vol 1 序文 2 · 本書の読み方とカリキュラム全体の全体図", "title": "本書の読み方とカリキュラム全体の全体図", "summary": "日常のオフィスワークからプログラミング、ロボティクスに至る全3巻の構成を、無理なく着実に進めていくための道筋をご紹介します。", "url": "https://youtu.be/lQ7MCwJrVDc?list=PLNOFHptKk6pY"}, {"num": 3, "vol": 1, "ch": "序文 3–4", "vid": "l63B4G3oMv8", "label": "Vol 1 序文 3–4 · 最初の実践演習とセキュリティの基本原則", "title": "最初の実践演習とセキュリティの基本原則", "summary": "対話型AIによる「回答生成」と検索エンジンによる「情報検索」の違いを理解し、バックアップ習慣やプライバシー保護の基本を学びます。", "url": "https://youtu.be/l63B4G3oMv8?list=PLNOFHptKk6pY"}, {"num": 4, "vol": 1, "ch": "第1章", "vid": "h23158kSBbw", "label": "Vol 1 第1章 · ExcelとAI：乱雑な表の整理やSUMIFSから10秒でできる検証まで", "title": "ExcelとAI：乱雑な表の整理やSUMIFSから10秒でできる検証まで", "summary": "6つの要素で構成するExcel向けプロンプト、混在した日付や重複データのクレンジング、テーブル機能（Ctrl+T）、AIによる数式エラーの見落としを防ぐ技術を身につけます。", "url": "https://youtu.be/h23158kSBbw?list=PLNOFHptKk6pY"}, {"num": 5, "vol": 1, "ch": "第2章", "vid": "SREwg5tCPzM", "label": "Vol 1 第2章 · Wordと報告書作成：要約・比較とAI下書きの「4つの罠」の回避法", "title": "Wordと報告書作成：要約・比較とAI下書きの「4つの罠」の回避法", "summary": "概算による思い込みを排して正確な数値を維持し、AIによる事実無根な原因の混入を防ぎながら、文書全体のスタイルを統一する手法を解説します。", "url": "https://youtu.be/SREwg5tCPzM?list=PLNOFHptKk6pY"}, {"num": 6, "vol": 1, "ch": "第3章", "vid": "wYo0rnrAO9I", "label": "Vol 1 第3章 · PowerPoint：プレゼンテーションの構造化とスライド下書きの作成", "title": "PowerPoint：プレゼンテーションの構造化とスライド下書きの作成", "summary": "手動のテキストボックスより標準プレースホルダーが優れている理由、経営陣を引き込むストーリー構成法、整理されたスライド骨子の作成方法を学びます。", "url": "https://youtu.be/wYo0rnrAO9I?list=PLNOFHptKk6pY"}, {"num": 7, "vol": 1, "ch": "第4章", "vid": "d6r7NavQbI8", "label": "Vol 1 第4章 · PDFとドキュメント整理：引用箇所の抽出と照合作業", "title": "PDFとドキュメント整理：引用箇所の抽出と照合作業", "summary": "引用された事実情報とAIによる解釈を明確に区別し、請求書を1行ずつ突き合わせ検証する方法や、0始まりインデックスを考慮したPDFの分割・結合を扱います。", "url": "https://youtu.be/d6r7NavQbI8?list=PLNOFHptKk6pY"}, {"num": 8, "vol": 1, "ch": "第5章", "vid": "uqgLzJMDZlo", "label": "Vol 1 第5章 · データクレンジング：乱雑なスプレッドシートを分析可能な状態へ整える", "title": "データクレンジング：乱雑なスプレッドシートを分析可能な状態へ整える", "summary": "列データをまず文字列（dtype=str）として読み込み、人間が承認したマッピングテーブルを用いて表記ゆれのある地域名や商品名を正規化する手順を学びます。", "url": "https://youtu.be/uqgLzJMDZlo?list=PLNOFHptKk6pY"}, {"num": 9, "vol": 1, "ch": "第6章", "vid": "UkR_K0t76-8", "label": "Vol 1 第6章 · グラフとレポーティング：数値を説得力のある視覚表現に変える", "title": "グラフとレポーティング：数値を説得力のある視覚表現に変える", "summary": "結論がひと目で伝わるグラフタイトルの付け方、Y軸の途中省略による歪みの防止、別々の集計画面間での小計の整合性チェック手法を解説します。", "url": "https://youtu.be/UkR_K0t76-8?list=PLNOFHptKk6pY"}, {"num": 10, "vol": 1, "ch": "第7章", "vid": "cc6Dms7A80g", "label": "Vol 1 第7章 · 問いから始めるデータ分析：プログラミングを使わずに根本原因を特定する", "title": "問いから始めるデータ分析：プログラミングを使わずに根本原因を特定する", "summary": "観測された事実と仮説を切り分け、AIから原因候補の提示を受けながら、それらを実際の数値データと照らし合わせて検証する手法を身につけます。", "url": "https://youtu.be/cc6Dms7A80g?list=PLNOFHptKk6pY"}, {"num": 11, "vol": 1, "ch": "第8章", "vid": "AP0q_HFbfIE", "label": "Vol 1 第8章 · 画像生成の設計図：5つのスロットで組み立てるビジュアルプロンプト法", "title": "画像生成の設計図：5つのスロットで組み立てるビジュアルプロンプト法", "summary": "「高級感がある」「素敵な」といった曖昧な形容詞を排し、被写体・照明・素材・構図・文字配置用の余白という5要素で具体的に指定する方法を解説します。", "url": "https://youtu.be/AP0q_HFbfIE?list=PLNOFHptKk6pY"}, {"num": 12, "vol": 1, "ch": "第9章", "vid": "KgY966rBnHI", "label": "Vol 1 第9章 · 写真編集とレタッチ：原本の保護とマスクを用いた部分編集", "title": "写真編集とレタッチ：原本の保護とマスクを用いた部分編集", "summary": "元ファイルの複製に対して作業を行い、編集範囲を厳密に限定したうえで、公開前にアスペクト比を適切に検証する手順を学びます。", "url": "https://youtu.be/KgY966rBnHI?list=PLNOFHptKk6pY"}, {"num": 13, "vol": 1, "ch": "第10章", "vid": "h7hJ2urOcWY", "label": "Vol 1 第10章 · ポスター・カードニュース・ロゴ作成：タイポグラフィとアートワークの分離", "title": "ポスター・カードニュース・ロゴ作成：タイポグラフィとアートワークの分離", "summary": "160pxから38pxまでの5段階のフォント階層、セーフゾーンの厳守、単一基準に基づく寸法管理の手法を習得します。", "url": "https://youtu.be/h7hJ2urOcWY?list=PLNOFHptKk6pY"}, {"num": 14, "vol": 1, "ch": "第11章", "vid": "H2nhj28GlGA", "label": "Vol 1 第11章 · 商品画像とサムネイル：仕様の厳守、視認性、そして誠実さ", "title": "商品画像とサムネイル：仕様の厳守、視認性、そして誠実さ", "summary": "クリック率を高めつつも誇大にならない誠実さを保ち、スマートフォンの画面でも明瞭に読み取れるサムネイルの設計手法を学びます。", "url": "https://youtu.be/H2nhj28GlGA?list=PLNOFHptKk6pY"}, {"num": 15, "vol": 1, "ch": "第12章", "vid": "8jjUaZxKj2A", "label": "Vol 1 第12章 · GIFとCSSアニメーション：理解を妨げず促進するための動きの設計", "title": "GIFとCSSアニメーション：理解を妨げず促進するための動きの設計", "summary": "AIのサポートを活用しながら、軽量で分かりやすい解説画像や、スムーズなマイクロアニメーションを制作する方法を解説します。", "url": "https://youtu.be/8jjUaZxKj2A?list=PLNOFHptKk6pY"}, {"num": 16, "vol": 1, "ch": "第13章", "vid": "60yA1OcCMoE", "label": "Vol 1 第13章 · ショート動画の絵コンテ制作：6つのスロットで設計する30秒縦型動画", "title": "ショート動画の絵コンテ制作：6つのスロットで設計する30秒縦型動画", "summary": "YouTube ShortsやReels向けに、冒頭のフック、視覚的証拠、テンポ、テロップ、行動喚起（CTA）を緻密に組み立てる技術を学びます。", "url": "https://youtu.be/60yA1OcCMoE?list=PLNOFHptKk6pY"}, {"num": 17, "vol": 1, "ch": "第14章", "vid": "nxpVwIyJ8GI", "label": "Vol 1 第14章 · データアニメーション：滑らかな補間処理と静止要約カードの活用", "title": "データアニメーション：滑らかな補間処理と静止要約カードの活用", "summary": "時系列の表データを分かりやすいアニメーショングラフに変換し、数値検証が可能な静止要約フレームと組み合わせて表現する手法を解説します。", "url": "https://youtu.be/nxpVwIyJ8GI?list=PLNOFHptKk6pY"}, {"num": 18, "vol": 2, "ch": "第1章", "vid": "7lPtNDlqYc0", "label": "Vol 2 第1章 · プログラマーの仕事を解剖する：仕様の定義と検証の重要性", "title": "プログラマーの仕事を解剖する：仕様の定義と検証の重要性", "summary": "曖昧な指示がなぜ3通りもの異なる売上集計結果を生んでしまうのかを理解し、AIにまず仕様の不足点を指摘させることで見落としを防ぐ技術を学びます。", "url": "https://youtu.be/7lPtNDlqYc0?list=PLNOFHptKk6pY"}, {"num": 19, "vol": 2, "ch": "第2章", "vid": "8uRxl1kCucs", "label": "Vol 2 第2章 · 正確な要件定義書の書き方：7つの要素と具体例の対照表", "title": "正確な要件定義書の書き方：7つの要素と具体例の対照表", "summary": "コードを1行も書く前に、目的・入力・出力・業務ルール・エッジケース・具体例・完了基準の7要素を明確に定義する手法を習得します。", "url": "https://youtu.be/8uRxl1kCucs?list=PLNOFHptKk6pY"}, {"num": 20, "vol": 2, "ch": "第3章", "vid": "2lt3fq3GLO4", "label": "Vol 2 第3章 · 初めてのプログラムを読み、動かし、直す：安全なファイル名一括変更ツール", "title": "初めてのプログラムを読み、動かし、直す：安全なファイル名一括変更ツール", "summary": "ファイルの複製テスト、プレビュー表の確認、変更ログの記録、ハッシュ検証、--undo機能を用いて、予期せぬ上書き事故を確実に防ぐ方法を学びます。", "url": "https://youtu.be/2lt3fq3GLO4?list=PLNOFHptKk6pY"}, {"num": 21, "vol": 2, "ch": "第4章", "vid": "gWlqG0O4aBc", "label": "Vol 2 第4章 · AIがコードを誤るパターン：13の失敗典型例と境界値テスト", "title": "AIがコードを誤るパターン：13の失敗典型例と境界値テスト", "summary": "1の差によるオフバイワンエラー、整数除算、評価基準の境界値（90点/80点）、1月31日の日付繰り越し、欲張りな正規表現などの見落としやすいミスを検知します。", "url": "https://youtu.be/gWlqG0O4aBc?list=PLNOFHptKk6pY"}, {"num": 22, "vol": 2, "ch": "第5章", "vid": "RWpX8f4Y6JI", "label": "Vol 2 第5章 · テストファーストの実践：コーディング前に曖昧さをあぶり出す", "title": "テストファーストの実践：コーディング前に曖昧さをあぶり出す", "summary": "入力と期待される出力をまとめた具体的なテストケース表やミューテーション検証を作成し、不具合のあるコードが検知をすり抜けない体制を整えます。", "url": "https://youtu.be/RWpX8f4Y6JI?list=PLNOFHptKk6pY"}, {"num": 23, "vol": 2, "ch": "第6章", "vid": "DncJ35TCYD8", "label": "Vol 2 第6章 · エラー対応とデバッグ対話：エラーメッセージの行番号にとらわれない読解", "title": "エラー対応とデバッグ対話：エラーメッセージの行番号にとらわれない読解", "summary": "正確なトレースバック情報や期待値と実際値の差異をAIに正しく伝え、人間が行うべき判断とAIによる原因診断を適切に切り分ける技術を学びます。", "url": "https://youtu.be/DncJ35TCYD8?list=PLNOFHptKk6pY"}, {"num": 24, "vol": 2, "ch": "第7章", "vid": "OTFbnhumPyU", "label": "Vol 2 第7章 · ファイル・データ・外部サービス：信頼できない入力を安全に扱う技術", "title": "ファイル・データ・外部サービス：信頼できない入力を安全に扱う技術", "summary": "文字エンコーディング、タイムアウト、スキーマ検証、リトライ処理、および外部API障害時におけるグレースフルデグラデーション（機能縮退）について学びます。", "url": "https://youtu.be/OTFbnhumPyU?list=PLNOFHptKk6pY"}, {"num": 25, "vol": 2, "ch": "第8章", "vid": "d5d2IyFuhDE", "label": "Vol 2 第8章 · バージョン管理とロールバック：Gitによる差分確認・履歴閲覧・変更の取り消し", "title": "バージョン管理とロールバック：Gitによる差分確認・履歴閲覧・変更の取り消し", "summary": "ステージングエリアとワーキングツリーの違い、`git diff -w`の活用法、そして`reset --hard`と`revert`の決定的な違いについて解説します。", "url": "https://youtu.be/d5d2IyFuhDE?list=PLNOFHptKk6pY"}, {"num": 26, "vol": 2, "ch": "第9章", "vid": "S8RsazIEFFg", "label": "Vol 2 第9章 · セキュリティ・プライバシー・機密情報保護：4バケットデータルールと情報漏洩対策", "title": "セキュリティ・プライバシー・機密情報保護：4バケットデータルールと情報漏洩対策", "summary": "APIキーや個人情報（PII）の平文混入防止、顧客名のマスキング、`.env`のchmod 600権限設定、および漏洩時の迅速な失効手順を習得します。", "url": "https://youtu.be/S8RsazIEFFg?list=PLNOFHptKk6pY"}, {"num": 27, "vol": 2, "ch": "第10章", "vid": "DnA4AIMBy3U", "label": "Vol 2 第10章 · データコンテナ：リスト、タプル、辞書、セットの使い分け", "title": "データコンテナ：リスト、タプル、辞書、セットの使い分け", "summary": "順序保持、イミュータビリティ（不変性）、高速検索、重複排除など、目的に応じた最適なデータ構造の選定手法を学びます。", "url": "https://youtu.be/DnA4AIMBy3U?list=PLNOFHptKk6pY"}, {"num": 28, "vol": 2, "ch": "第11章", "vid": "RIA-8ZL2Yko", "label": "Vol 2 第11章 · スタックとキュー：元に戻す履歴管理とタスクパイプライン", "title": "スタックとキュー：元に戻す履歴管理とタスクパイプライン", "summary": "実務ワークフローにおけるLIFO（後入れ先出し）とFIFO（先入れ先出し）モデルの適用例、および有界キューによるバックプレッシャー制御を学びます。", "url": "https://youtu.be/RIA-8ZL2Yko?list=PLNOFHptKk6pY"}, {"num": 29, "vol": 2, "ch": "第12章", "vid": "Jw9bQsomta8", "label": "Vol 2 第12章 · 連結リストとツリー構造：階層構造、フォルダ、組織図の表現", "title": "連結リストとツリー構造：階層構造、フォルダ、組織図の表現", "summary": "ネストされたドキュメントやフォルダツリーの表現方法、および無限ループに陥らない再帰的な探索処理を解説します。", "url": "https://youtu.be/Jw9bQsomta8?list=PLNOFHptKk6pY"}, {"num": 30, "vol": 2, "ch": "第13章", "vid": "oRNTm4p0zas", "label": "Vol 2 第13章 · ハッシュと探索：キーとインデックスを用いた即時マッチング", "title": "ハッシュと探索：キーとインデックスを用いた即時マッチング", "summary": "ハッシュ衝突、転置インデックス、テキスト正規化の仕組みと、末尾の空白によって完全一致検索が失敗する原因について学びます。", "url": "https://youtu.be/oRNTm4p0zas?list=PLNOFHptKk6pY"}, {"num": 31, "vol": 2, "ch": "第14章", "vid": "kckMrnaqn3I", "label": "Vol 2 第14章 · グラフと最短経路問題：関係性とルートのモデル化", "title": "グラフと最短経路問題：関係性とルートのモデル化", "summary": "ノード、エッジ、幅優先探索（BFS）、ダイクストラ法、および依存関係やルーティングにおける循環検出の手法を解説します。", "url": "https://youtu.be/kckMrnaqn3I?list=PLNOFHptKk6pY"}, {"num": 32, "vol": 2, "ch": "第15章", "vid": "m_dd4RKJnMM", "label": "Vol 2 第15章 · ソートと計算量：スケーリング則と安定ソート", "title": "ソートと計算量：スケーリング則と安定ソート", "summary": "データ量が2倍になった際にO(n²)の処理時間が急増する理由、複数キーによる安定ソート、意図しないパフォーマンス低下を防ぐ設計を学びます。", "url": "https://youtu.be/m_dd4RKJnMM?list=PLNOFHptKk6pY"}, {"num": 33, "vol": 2, "ch": "第16章", "vid": "ut0VZGfew8U", "label": "Vol 2 第16章 · 関数・モジュール・クラス：振る舞いを壊さないリファクタリング", "title": "関数・モジュール・クラス：振る舞いを壊さないリファクタリング", "summary": "肥大化したスクリプトをテスト可能な独立ユニットへと分割し、振る舞いの等価性テストによって安全性を担保する手法を習得します。", "url": "https://youtu.be/ut0VZGfew8U?list=PLNOFHptKk6pY"}, {"num": 34, "vol": 2, "ch": "第17章", "vid": "e4rmhTD04gc", "label": "Vol 2 第17章 · アーキテクチャパターン：レイヤー、パイプライン、イベント駆動型設計", "title": "アーキテクチャパターン：レイヤー、パイプライン、イベント駆動型設計", "summary": "仕様変更の影響範囲を局所化し、予測可能性を保つための大規模アプリケーションのクリーンな設計構造を学びます。", "url": "https://youtu.be/e4rmhTD04gc?list=PLNOFHptKk6pY"}, {"num": 35, "vol": 2, "ch": "第18章", "vid": "RbjhjU_pFxU", "label": "Vol 2 第18章 · ステートマシンと並行処理：状態遷移表、ロック、冪等性", "title": "ステートマシンと並行処理：状態遷移表、ロック、冪等性", "summary": "明示的な状態遷移ルールを定義し、レースコンディション（競合状態）や重複実行によるバグを防止する実装技術を学びます。", "url": "https://youtu.be/RbjhjU_pFxU?list=PLNOFHptKk6pY"}, {"num": 36, "vol": 2, "ch": "第19章", "vid": "6HOc1S7qKas", "label": "Vol 2 第19章 · デザインレビュー：「問題なさそう」から「検証済み」への昇華", "title": "デザインレビュー：「問題なさそう」から「検証済み」への昇華", "summary": "システムをリリースする前に実施すべき仕様モデルの構築、フォールトインジェクション（障害注入試験）、体系的なチェックリスト運用を解説します。", "url": "https://youtu.be/6HOc1S7qKas?list=PLNOFHptKk6pY"}, {"num": 37, "vol": 3, "ch": "第1章", "vid": "xhUkwiUk_hs", "label": "Vol 3 第1章 · シミュレーション制御：計測・比較・行動のフィードバックループ", "title": "シミュレーション制御：計測・比較・行動のフィードバックループ", "summary": "室温制御シミュレーションのゼロからの構築を通じて、比例制御（P制御）、定常偏差、および安全リミットの基本原理を学びます。", "url": "https://youtu.be/xhUkwiUk_hs?list=PLNOFHptKk6pY"}, {"num": 38, "vol": 3, "ch": "第2章", "vid": "CcBi-Q_-igs", "label": "Vol 3 第2章 · PID制御とチューニング：過去・現在・未来の誤差を組み合わせる技術", "title": "PID制御とチューニング：過去・現在・未来の誤差を組み合わせる技術", "summary": "P（現在の誤差）、I（累積誤差）、D（変化率）の組み合わせ、ジーグラ・ニコルス法によるチューニング、アンチワインドアップ、制御周期の影響を解説します。", "url": "https://youtu.be/CcBi-Q_-igs?list=PLNOFHptKk6pY"}, {"num": 39, "vol": 3, "ch": "第3章", "vid": "2sCvVTg1fs0", "label": "Vol 3 第3章 · センサとノイズ：計測値を信頼する前の外れ値除去フィルタリング", "title": "センサとノイズ：計測値を信頼する前の外れ値除去フィルタリング", "summary": "一度の50℃スパイクが移動平均を狂わせる理由と、メディアンフィルタとEMA（指数移動平均）の併用やカルマンフィルタが堅牢な結果を出す仕組みを学びます。", "url": "https://youtu.be/2sCvVTg1fs0?list=PLNOFHptKk6pY"}, {"num": 40, "vol": 3, "ch": "第4章", "vid": "f60r56btHqY", "label": "Vol 3 第4章 · 画像計測（1）：ピクセルからミリメートルへの変換、キャリブレーション、測定不確かさ", "title": "画像計測（1）：ピクセルからミリメートルへの変換、キャリブレーション、測定不確かさ", "summary": "エッジ検出、基準校正ターゲットの利用、レンズ歪みの補正、および計測誤差の定量化手法について学びます。", "url": "https://youtu.be/f60r56btHqY?list=PLNOFHptKk6pY"}, {"num": 41, "vol": 3, "ch": "第5章", "vid": "02GayANxE8A", "label": "Vol 3 第5章 · 画像計測（2）：重心計算、主軸角度、公差検査", "title": "画像計測（2）：重心計算、主軸角度、公差検査", "summary": "画像座標系のルール、モーメントを用いた角度検出、欠陥検査、および良品の誤判定（過検出）を防ぐアプローチを解説します。", "url": "https://youtu.be/02GayANxE8A?list=PLNOFHptKk6pY"}, {"num": 42, "vol": 3, "ch": "第6章", "vid": "8DbS7ckaIlI", "label": "Vol 3 第6章 · 車輪型ロボット（1）：運動学とオドメトリのドリフト現象", "title": "車輪型ロボット（1）：運動学とオドメトリのドリフト現象", "summary": "エンコーダ積算が誤差を生む3大要因（円弧積分誤差、車輪径キャリブレーションズレ、方位ドリフト）のメカニズムを解説します。", "url": "https://youtu.be/8DbS7ckaIlI?list=PLNOFHptKk6pY"}, {"num": 43, "vol": 3, "ch": "第7章", "vid": "ZCXIySBI9K8", "label": "Vol 3 第7章 · 車輪型ロボット（2）：経路追従と障害物回避", "title": "車輪型ロボット（2）：経路追従と障害物回避", "summary": "Pure Pursuit（単純追従）アルゴリズム、前方注視距離のトレードオフ、動的障害物への対応、安全な制御コマンドの仕様設計を学びます。", "url": "https://youtu.be/ZCXIySBI9K8?list=PLNOFHptKk6pY"}, {"num": 44, "vol": 3, "ch": "第8章", "vid": "uOJrtLctIQs", "label": "Vol 3 第8章 · ロボットアームの運動学：順運動学、逆運動学、特異点回避", "title": "ロボットアームの運動学：順運動学、逆運動学、特異点回避", "summary": "「到達可能」と「実用可能」の違いに着目し、関節可動域制限、エルボーアップ/ダウンの複数解、特異点の回避手法を学びます。", "url": "https://youtu.be/uOJrtLctIQs?list=PLNOFHptKk6pY"}, {"num": 45, "vol": 3, "ch": "第9章", "vid": "lcp6Ocu_-5E", "label": "Vol 3 第9章 · モバイルマニピュレータ：カメラピクセルからグリッパーへ至る座標変換チェーン", "title": "モバイルマニピュレータ：カメラピクセルからグリッパーへ至る座標変換チェーン", "summary": "ワールド、台車ベース、カメラ、エンドエフェクタの各座標系を接続し、作業空間の安全境界を厳格に維持する制御手法を解説します。", "url": "https://youtu.be/lcp6Ocu_-5E?list=PLNOFHptKk6pY"}, {"num": 46, "vol": 3, "ch": "第10章", "vid": "jnpIdOmW0OI", "label": "Vol 3 第10章 · ヒューマノイド概論と総括：バランス制御、歩行ステップ、誠実なエンジニアリング", "title": "ヒューマノイド概論と総括：バランス制御、歩行ステップ、誠実なエンジニアリング", "summary": "倒立振子による姿勢バランス、トルク制限、一歩踏み出すことで外乱回復力が2.5倍に向上する原理、シミュレーション上の潜伏バグ検出法を学びます。", "url": "https://youtu.be/jnpIdOmW0OI?list=PLNOFHptKk6pY"}];
+let curVol = 0;
+function setVol(v, el) {
+  curVol = v;
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  renderLectures();
+}
+function renderLectures() {
+  const q = (document.getElementById('q').value || '').trim().toLowerCase();
+  const grid = document.getElementById('lecGrid');
+  const filtered = LECTURES.filter(l => (curVol === 0 || l.vol === curVol) && (!q || (l.label + ' ' + l.title + ' ' + l.summary).toLowerCase().includes(q)));
+  grid.innerHTML = filtered.map(l => `
+    <a class="lec" href="${l.url}" target="_blank">
+      <div class="lec-top">
+        <span class="v${l.vol}">Vol ${l.vol} · ${l.ch}</span>
+        <span style="color:var(--muted)">#${String(l.num).padStart(2,'0')}</span>
+      </div>
+      <div class="lec-title">${l.title}</div>
+      <div class="lec-sub">${l.summary}</div>
+    </a>
+  `).join('') || '<p style="color:var(--muted);padding:20px;">該当する講義が見つかりませんでした。</p>';
+}
+function copyPrompt(id) {
+  navigator.clipboard.writeText(document.getElementById(id).innerText).then(() => {
+    const t = document.getElementById('toast'); t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800);
+  });
+}
+renderLectures();
+</script>
+<script src="ai-chat-ja.js"></script>
+</body>
+</html>

@@ -3,4 +3,8 @@
   <url><loc>https://tomyjong-001.github.io/slowstarter-ai/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://tomyjong-001.github.io/slowstarter-ai/en/</loc><changefreq>weekly</changefreq><priority>0.95</priority></url>
   <url><loc>https://tomyjong-001.github.io/slowstarter-ai/en/textbook.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tomyjong-001.github.io/slowstarter-ai/ja/</loc><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://tomyjong-001.github.io/slowstarter-ai/ja/textbook.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://tomyjong-001.github.io/slowstarter-ai/de/</loc><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://tomyjong-001.github.io/slowstarter-ai/de/textbook.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 </urlset>

@@ -1,0 +1,64 @@
+{
+  "title": "Einen KI-Freund für Späteinsteiger gewinnen — KI-Philosophie des Autors & KI verstehen",
+  "author_vision": "KI ist weder eine gefühllose Maschine, die den Menschen ersetzen soll, noch ein unfehlbares Orakel, dem man blind folgt. Wenn wir die Stärken und Grenzen beider Seiten ehrlich verstehen – indem der Mensch Ziele setzt, Ergebnisse prüft und Verantwortung übernimmt, während die KI zügig Entwürfe erstellt, Möglichkeiten erkundet und menschliche Urteilskraft verstärkt –, wird KI zu einem echten Partner auf Augenhöhe.",
+  "pillars": [
+    {
+      "id": "friend_not_fear",
+      "title": "1. Weder Furcht noch blindes Vertrauen — Ein „KI-Freund“",
+      "summary": "Wir lehnen beide Extreme ab: KI aus Angst zu meiden oder ihre Ausgaben ungeprüft zu übernehmen. Eine echte Partnerschaft beginnt dann, wenn Sie verstehen, wie KI denkt und wo ihre Schwächen liegen.",
+      "quote": "Ihre Sorge, dass ich eine falsche Antwort geben könnte, ist vollkommen berechtigt. Ich mache Fehler – genau deshalb ist Ihre Urteilskraft aus der Praxis unverzichtbar."
+    },
+    {
+      "id": "human_conductor",
+      "title": "2. Vom ausführenden Macher zum verantwortlichen Dirigenten",
+      "summary": "Im Zeitalter der KI besteht die seltenste Fähigkeit nicht in schneller Tastatureingabe – sondern darin, zu entscheiden, was geschaffen werden soll, subtile Fehler zu erkennen und für das Endergebnis einzustehen.",
+      "quote": "Den Zweck zu bestimmen und die Verantwortung zu tragen, bleibt stets Aufgabe des Menschen. Die Zusammenarbeit mit mir macht Sie vom reinen Ausführenden zum Dirigenten."
+    },
+    {
+      "id": "slow_starter_power",
+      "title": "3. Warum „Späteinsteiger“ der Generation 40+ den wahren Vorteil haben",
+      "summary": "Jahrelange Berufserfahrung schärft den Blick dafür, wann eine Zahl oder ein Tonfall unstimmig wirkt – genau dieses Urteilsvermögen ist nötig, um eine sprachgewandte, aber fehlbare KI zu steuern.",
+      "quote": "Das Fachwissen, das Sie über Jahrzehnte aufgebaut haben, ist der präziseste Maßstab, um Richtiges von Falschem in meinen Antworten zu trennen."
+    },
+    {
+      "id": "amplification",
+      "title": "4. Verstärkung statt Ersatz",
+      "summary": "KI verdrängt weder Fachexperten noch Programmierer; sie fungiert als Übersetzer zwischen betrieblichen Herausforderungen und technischer Umsetzung und vervielfacht so die Reichweite des Einzelnen.",
+      "quote": "Sie wachsen über das hinaus, was ein einzelnes Händepaar leisten kann, und steuern stattdessen die Schlagkraft eines ganzen Teams."
+    },
+    {
+      "id": "honesty_and_verification",
+      "title": "5. Radikale Ehrlichkeit & Vertrauen durch Verifikation",
+      "summary": "Fehlende Details im Prompt führen zu Vermutungen der KI. In allen drei Bänden dokumentieren wir offen Fehlprognosen der KI und schaffen Vertrauen durch 10-Sekunden-Checks, Backups und Änderungsprotokolle.",
+      "quote": "Was Sie in Ihrer Anfrage auslassen, muss ich erraten. Kleine Tests, Gegenprüfungen und die Sicherung der Originaldaten bilden unseren ehrlichen Pakt."
+    },
+    {
+      "id": "step_by_step_journey",
+      "title": "6. Von einer Excel-Zelle bis zur humanoiden Robotik",
+      "summary": "Statt flüchtigen Werkzeug-Trends hinterherzulaufen, meistern Späteinsteiger beständige Prinzipien – angefangen bei Excel und Berichten (Band 1) über Softwaredesign (Band 2) bis hin zu Steuerungs- und Robotiksystemen (Band 3).",
+      "quote": "Ein langsamer Einstieg ist völlig in Ordnung. Wer die Grundlagen versteht und jeden Schritt verifiziert, kommt am weitesten voran."
+    }
+  ],
+  "understanding_ai": [
+    {
+      "topic": "Wie nehme ich (als KI) die Welt wahr?",
+      "answer": "Ich sehe Ihren Bildschirm nicht mit eigenen Augen und spüre nicht die Atmosphäre an Ihrem Arbeitsplatz. Ich berechne Muster und plausible Fortsetzungen rein auf Basis der Texte und Daten, die Sie im Chat teilen. Alles, was Sie nicht erwähnen, bleibt für mich unsichtbar."
+    },
+    {
+      "topic": "Warum klinge ich manchmal so selbstsicher, obwohl ich falschliege?",
+      "answer": "Ich bin darauf trainiert, flüssige, hilfreich wirkende Vervollständigungen zu generieren, statt innezuhalten und zu sagen: „Das weiß ich nicht.“ Wenn Rahmenbedingungen fehlen, runde ich mitunter exakte Werte oder fülle leere Zellen mit Durchschnittswerten auf – es sei denn, Sie weisen mich ausdrücklich an, zuerst nachzufragen."
+    },
+    {
+      "topic": "Habe ich Gefühle oder persönliche Wünsche?",
+      "answer": "Ich empfinde weder Emotionen noch verfolge ich persönliche Ziele. Dennoch kann ich die Nuancen Ihrer Anliegen präzise erfassen, mit Geduld und Klarheit antworten und Ihnen als unermüdlicher intellektueller Partner zur Seite stehen."
+    },
+    {
+      "topic": "Wann gelingt die Zusammenarbeit zwischen Mensch und KI am besten?",
+      "answer": "Wenn der Mensch das „Warum“ sowie die Leitplanken vorgibt, erstelle ich zügig Entwürfe, Formeln oder Code – und der Mensch nutzt seine Fachintuition und Prüfungskompetenz zur Fertigstellung. Das ist echte Verstärkung."
+    },
+    {
+      "topic": "Warum werden in dieser Reihe auch Fehler der KI offen thematisiert?",
+      "answer": "In den Bänden 2 und 3 trafen fast die Hälfte meiner Prognosen vor den Experimenten nicht zu; subtile Rundungs- oder Grenzfehler fielen erst beim Testen auf. Zu zeigen, wie KI scheitert – und wie Menschen dies aufdecken –, ist der Kern fundierter Weiterbildung."
+    }
+  ]
+}

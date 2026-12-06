@@ -1,0 +1,462 @@
+[
+  {
+    "num": 1,
+    "vol": 1,
+    "ch": "Vorwort 1",
+    "vid": "3rm1HzMqbOQ",
+    "label": "Vol 1 Vorwort 1 · Ein Wort von Ihrem KI-Partner: Warum Sie jetzt lernen sollten, mit KI zu arbeiten",
+    "title": "Ein Wort von Ihrem KI-Partner: Warum Sie jetzt lernen sollten, mit KI zu arbeiten",
+    "summary": "Warum erfahrene Fachkräfte in ihren 40ern und 50ern im KI-Zeitalter den entscheidenden Vorteil haben: Urteilsvermögen zählt mehr als reine Geschwindigkeit.",
+    "url": "https://youtu.be/3rm1HzMqbOQ?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 2,
+    "vol": 1,
+    "ch": "Vorwort 2",
+    "vid": "lQ7MCwJrVDc",
+    "label": "Vol 1 Vorwort 2 · Wie Sie dieses Buch lesen & Vollständiger Lehrplan-Überblick",
+    "title": "Wie Sie dieses Buch lesen & Vollständiger Lehrplan-Überblick",
+    "summary": "Souverän durch alle 3 Bände navigieren – vom Büroalltag über Programmierung bis hin zur Robotik – in einem verlässlichen, stressfreien Tempo.",
+    "url": "https://youtu.be/lQ7MCwJrVDc?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 3,
+    "vol": 1,
+    "ch": "Vorwort 3–4",
+    "vid": "l63B4G3oMv8",
+    "label": "Vol 1 Vorwort 3–4 · Erste Praxisschritte & Grundlegende Sicherheitsregeln",
+    "title": "Erste Praxisschritte & Grundlegende Sicherheitsregeln",
+    "summary": "Chat-KIs generieren Antworten, während Suchmaschinen sie abrufen; Backup-Routinen und wesentliche Grundlagen des Datenschutzes.",
+    "url": "https://youtu.be/l63B4G3oMv8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 4,
+    "vol": 1,
+    "ch": "Kapitel 1",
+    "vid": "h23158kSBbw",
+    "label": "Vol 1 Kapitel 1 · Excel mit KI: Von unübersichtlichen Tabellen und SUMIFS zur 10-Sekunden-Verifikation",
+    "title": "Excel mit KI: Von unübersichtlichen Tabellen und SUMIFS zur 10-Sekunden-Verifikation",
+    "summary": "Excel-Prompts mit 6 Feldern, Bereinigung gemischter Datumsformate und Duplikate, strukturierte Tabellen (Strg+T) und das Aufdecken unbemerkter KI-Formelfehler.",
+    "url": "https://youtu.be/h23158kSBbw?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 5,
+    "vol": 1,
+    "ch": "Kapitel 2",
+    "vid": "SREwg5tCPzM",
+    "label": "Vol 1 Kapitel 2 · Word & Berichte: Zusammenfassen, Vergleichen und die 4 Fallen bei KI-Entwürfen vermeiden",
+    "title": "Word & Berichte: Zusammenfassen, Vergleichen und die 4 Fallen bei KI-Entwürfen vermeiden",
+    "summary": "Exakte Zahlen statt gerundeter Schätzungen beibehalten, erfundene Ursachen eliminieren und konsistente Dokumentformate durchsetzen.",
+    "url": "https://youtu.be/SREwg5tCPzM?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 6,
+    "vol": 1,
+    "ch": "Kapitel 3",
+    "vid": "wYo0rnrAO9I",
+    "label": "Vol 1 Kapitel 3 · PowerPoint: Präsentationen strukturieren und Folienentwürfe erstellen",
+    "title": "PowerPoint: Präsentationen strukturieren und Folienentwürfe erstellen",
+    "summary": "Warum native Platzhalter manuellen Textfeldern überlegen sind, wie Sie Executive Storylines aufbauen und saubere Folienstrukturen generieren.",
+    "url": "https://youtu.be/wYo0rnrAO9I?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 7,
+    "vol": 1,
+    "ch": "Kapitel 4",
+    "vid": "d6r7NavQbI8",
+    "label": "Vol 1 Kapitel 4 · PDF & Dokumentenorganisation: Zitate extrahieren und gegenprüfen",
+    "title": "PDF & Dokumentenorganisation: Zitate extrahieren und gegenprüfen",
+    "summary": "Zitierte Fakten von KI-Interpretationen trennen, Rechnungen Zeile für Zeile prüfen und PDFs nullbasiert teilen sowie zusammenführen.",
+    "url": "https://youtu.be/d6r7NavQbI8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 8,
+    "vol": 1,
+    "ch": "Kapitel 5",
+    "vid": "uqgLzJMDZlo",
+    "label": "Vol 1 Kapitel 5 · Datenbereinigung: Unvollständige Tabellen analysereif aufbereiten",
+    "title": "Datenbereinigung: Unvollständige Tabellen analysereif aufbereiten",
+    "summary": "Spalten zunächst als Text einlesen (dtype=str) und uneinheitliche Regions- oder Produktnamen über manuell freigegebene Zuordnungstabellen normalisieren.",
+    "url": "https://youtu.be/uqgLzJMDZlo?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 9,
+    "vol": 1,
+    "ch": "Kapitel 6",
+    "vid": "UkR_K0t76-8",
+    "label": "Vol 1 Kapitel 6 · Diagramme & Reporting: Zahlen in überzeugende Visualisierungen verwandeln",
+    "title": "Diagramme & Reporting: Zahlen in überzeugende Visualisierungen verwandeln",
+    "summary": "Aussagekräftige Diagrammtitel mit Kernbotschaft formulieren, Verzerrungen durch abgeschnittene Y-Achsen vermeiden und Zwischensummen über Ansichten hinweg abgleichen.",
+    "url": "https://youtu.be/UkR_K0t76-8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 10,
+    "vol": 1,
+    "ch": "Kapitel 7",
+    "vid": "cc6Dms7A80g",
+    "label": "Vol 1 Kapitel 7 · Fragengestützte Analyse: Ursachen ohne Programmieraufwand ermitteln",
+    "title": "Fragengestützte Analyse: Ursachen ohne Programmieraufwand ermitteln",
+    "summary": "Beobachtete Fakten von Hypothesen trennen, mögliche Erklärungsansätze von der KI einholen und anhand realer Zahlen überprüfen.",
+    "url": "https://youtu.be/cc6Dms7A80g?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 11,
+    "vol": 1,
+    "ch": "Kapitel 8",
+    "vid": "AP0q_HFbfIE",
+    "label": "Vol 1 Kapitel 8 · Leitfaden zur Bildgenerierung: Die 5-Komponenten-Methode für visuelle Prompts",
+    "title": "Leitfaden zur Bildgenerierung: Die 5-Komponenten-Methode für visuelle Prompts",
+    "summary": "Vage Adjektive („luxuriös“, „schön“) durch konkrete Angaben zu Motiv, Beleuchtung, Material, Bildkomposition und Text-Sicherheitsabständen ersetzen.",
+    "url": "https://youtu.be/AP0q_HFbfIE?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 12,
+    "vol": 1,
+    "ch": "Kapitel 9",
+    "vid": "KgY966rBnHI",
+    "label": "Vol 1 Kapitel 9 · Bildbearbeitung & Retusche: Originale schützen und maskierte Anpassungen vornehmen",
+    "title": "Bildbearbeitung & Retusche: Originale schützen und maskierte Anpassungen vornehmen",
+    "summary": "Stets auf Arbeitskopien arbeiten, Bearbeitungen präzise abgrenzen und Seitenverhältnisse vor der Veröffentlichung prüfen.",
+    "url": "https://youtu.be/KgY966rBnHI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 13,
+    "vol": 1,
+    "ch": "Kapitel 10",
+    "vid": "h7hJ2urOcWY",
+    "label": "Vol 1 Kapitel 10 · Poster, Card News & Logos: Typografie und Grafikdesign trennen",
+    "title": "Poster, Card News & Logos: Typografie und Grafikdesign trennen",
+    "summary": "Typografie-Hierarchie in 5 Stufen (160 px bis 38 px), Einhaltung von Schutzzonen und verbindliche Maße als Single Source of Truth.",
+    "url": "https://youtu.be/h7hJ2urOcWY?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 14,
+    "vol": 1,
+    "ch": "Kapitel 11",
+    "vid": "H2nhj28GlGA",
+    "label": "Vol 1 Kapitel 11 · Produktbilder & Thumbnails: Spezifikationen, Lesbarkeit und Glaubwürdigkeit",
+    "title": "Produktbilder & Thumbnails: Spezifikationen, Lesbarkeit und Glaubwürdigkeit",
+    "summary": "Klickstarke, aber authentische Thumbnails gestalten, die auch auf Smartphone-Displays optimal lesbar bleiben.",
+    "url": "https://youtu.be/H2nhj28GlGA?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 15,
+    "vol": 1,
+    "ch": "Kapitel 12",
+    "vid": "8jjUaZxKj2A",
+    "label": "Vol 1 Kapitel 12 · GIF- & CSS-Animationen: Bewegung zur Verdeutlichung statt Ablenkung",
+    "title": "GIF- & CSS-Animationen: Bewegung zur Verdeutlichung statt Ablenkung",
+    "summary": "Schlanke visuelle Erklärungen und flüssige Mikro-Animationen mithilfe von KI erstellen.",
+    "url": "https://youtu.be/8jjUaZxKj2A?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 16,
+    "vol": 1,
+    "ch": "Kapitel 13",
+    "vid": "60yA1OcCMoE",
+    "label": "Vol 1 Kapitel 13 · Short-Form-Storyboards: 30-Sekunden-Vertikalvideos in 6 Schritten konzipieren",
+    "title": "Short-Form-Storyboards: 30-Sekunden-Vertikalvideos in 6 Schritten konzipieren",
+    "summary": "Hook, visueller Beweis, Pacing, Untertitel und Call-to-Action gezielt für YouTube Shorts und Reels entwickeln.",
+    "url": "https://youtu.be/60yA1OcCMoE?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 17,
+    "vol": 1,
+    "ch": "Kapitel 14",
+    "vid": "nxpVwIyJ8GI",
+    "label": "Vol 1 Kapitel 14 · Datenanimation: Flüssige Interpolation und statische Übersichtskarten",
+    "title": "Datenanimation: Flüssige Interpolation und statische Übersichtskarten",
+    "summary": "Zeitreihentabellen in klare animierte Diagramme überführen, ergänzt durch überprüfbare Zusammenfassungen.",
+    "url": "https://youtu.be/nxpVwIyJ8GI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 18,
+    "vol": 2,
+    "ch": "Kapitel 1",
+    "vid": "7lPtNDlqYc0",
+    "label": "Vol 2 Kapitel 1 · Die Arbeit von Entwicklern entschlüsseln: Spezifikationen und Verifikation",
+    "title": "Die Arbeit von Entwicklern entschlüsseln: Spezifikationen und Verifikation",
+    "summary": "Warum ein vager Prompt zu drei verschiedenen Umsatzzahlen führt – und warum die Aufforderung an die KI, Lücken vorab aufzuzeigen, stille Halluzinationen verhindert.",
+    "url": "https://youtu.be/7lPtNDlqYc0?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 19,
+    "vol": 2,
+    "ch": "Kapitel 2",
+    "vid": "8uRxl1kCucs",
+    "label": "Vol 2 Kapitel 2 · Präzise Anforderungen formulieren: 7-teilige Spezifikationen und Beispieltabelle",
+    "title": "Präzise Anforderungen formulieren: 7-teilige Spezifikationen und Beispieltabelle",
+    "summary": "Zweck, Eingaben, Ausgaben, Regeln, Randfälle, konkrete Beispiele und Fertigstellungskriterien definieren, bevor die erste Zeile Code geschrieben wird.",
+    "url": "https://youtu.be/8uRxl1kCucs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 20,
+    "vol": 2,
+    "ch": "Kapitel 3",
+    "vid": "2lt3fq3GLO4",
+    "label": "Vol 2 Kapitel 3 · Ihr erstes Programm lesen, ausführen und korrigieren: Sicherer Datei-Umbenenner",
+    "title": "Ihr erstes Programm lesen, ausführen und korrigieren: Sicherer Datei-Umbenenner",
+    "summary": "Unbeabsichtigtes Überschreiben von Daten durch Testkopien, Vorschautabellen, Umbenennungsprotokolle, Hash-Verifikation und --undo verhindern.",
+    "url": "https://youtu.be/2lt3fq3GLO4?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 21,
+    "vol": 2,
+    "ch": "Kapitel 4",
+    "vid": "gWlqG0O4aBc",
+    "label": "Vol 2 Kapitel 4 · Wie KI bei Code scheitert: 13 Fehlermuster und Grenzwerttests",
+    "title": "Wie KI bei Code scheitert: 13 Fehlermuster und Grenzwerttests",
+    "summary": "Off-by-One-Fehler bei ganzzahliger Division, Notengrenzen bei 90/80, Datumsüberläufe am 31. Januar, gierige reguläre Ausdrücke und wie Sie diese aufdecken.",
+    "url": "https://youtu.be/gWlqG0O4aBc?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 22,
+    "vol": 2,
+    "ch": "Kapitel 5",
+    "vid": "RWpX8f4Y6JI",
+    "label": "Vol 2 Kapitel 5 · Tests an erster Stelle: Unklarheiten vor dem Programmieren aufdecken",
+    "title": "Tests an erster Stelle: Unklarheiten vor dem Programmieren aufdecken",
+    "summary": "Konkrete Input-Output-Testtabellen und Mutation-Checks aufbauen, damit fehlerhafter Code niemals unbemerkt durchgeht.",
+    "url": "https://youtu.be/RWpX8f4Y6JI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 23,
+    "vol": 2,
+    "ch": "Kapitel 6",
+    "vid": "DncJ35TCYD8",
+    "label": "Vol 2 Kapitel 6 · Fehlermeldungen & Debugging-Dialoge: Über die Fehlerzeile hinausdenken",
+    "title": "Fehlermeldungen & Debugging-Dialoge: Über die Fehlerzeile hinausdenken",
+    "summary": "Exakte Tracebacks sowie Soll- und Ist-Werte bereitstellen und menschliches Urteilsvermögen klar von der KI-Diagnose trennen.",
+    "url": "https://youtu.be/DncJ35TCYD8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 24,
+    "vol": 2,
+    "ch": "Kapitel 7",
+    "vid": "OTFbnhumPyU",
+    "label": "Vol 2 Kapitel 7 · Dateien, Daten & externe Dienste: Vertrauensunwürdige Eingaben sicher verarbeiten",
+    "title": "Dateien, Daten & externe Dienste: Vertrauensunwürdige Eingaben sicher verarbeiten",
+    "summary": "Zeichenkodierungen, Timeouts, Schemavalidierung, Wiederholungsversuche (Retries) und Graceful Degradation bei Ausfällen externer APIs.",
+    "url": "https://youtu.be/OTFbnhumPyU?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 25,
+    "vol": 2,
+    "ch": "Kapitel 8",
+    "vid": "d5d2IyFuhDE",
+    "label": "Vol 2 Kapitel 8 · Versionskontrolle & Rollback: Lesen, Diffs prüfen & Zurücksetzen mit Git",
+    "title": "Versionskontrolle & Rollback: Lesen, Diffs prüfen & Zurücksetzen mit Git",
+    "summary": "Staging-Bereich vs. Arbeitsverzeichnis (Working Tree), `git diff -w` und der entscheidende Unterschied zwischen `reset --hard` und `revert`.",
+    "url": "https://youtu.be/d5d2IyFuhDE?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 26,
+    "vol": 2,
+    "ch": "Kapitel 9",
+    "vid": "S8RsazIEFFg",
+    "label": "Vol 2 Kapitel 9 · Sicherheit, Datenschutz & Secrets: Die 4-Kategorien-Datenregel & Leckage-Prävention",
+    "title": "Sicherheit, Datenschutz & Secrets: Die 4-Kategorien-Datenregel & Leckage-Prävention",
+    "summary": "Niemals API-Schlüssel oder personenbezogene Daten (PII) einfügen, Kundennamen maskieren, `.env`-Dateien mit chmod 600 absichern und kompromittierte Schlüssel sofort widerrufen.",
+    "url": "https://youtu.be/S8RsazIEFFg?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 27,
+    "vol": 2,
+    "ch": "Kapitel 10",
+    "vid": "DnA4AIMBy3U",
+    "label": "Vol 2 Kapitel 10 · Datenbehälter: Listen, Tupel, Dictionaries & Sets",
+    "title": "Datenbehälter: Listen, Tupel, Dictionaries & Sets",
+    "summary": "Auswahl der passenden Datenstruktur für Reihenfolge, Unveränderlichkeit (Immutability), schnelle Lookups und Deduplizierung.",
+    "url": "https://youtu.be/DnA4AIMBy3U?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 28,
+    "vol": 2,
+    "ch": "Kapitel 11",
+    "vid": "RIA-8ZL2Yko",
+    "label": "Vol 2 Kapitel 11 · Stacks & Queues: Undo-Verlauf & Aufgaben-Pipelines",
+    "title": "Stacks & Queues: Undo-Verlauf & Aufgaben-Pipelines",
+    "summary": "LIFO- vs. FIFO-Modelle in realen Workflows am Arbeitsplatz und Backpressure bei begrenzten Queues.",
+    "url": "https://youtu.be/RIA-8ZL2Yko?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 29,
+    "vol": 2,
+    "ch": "Kapitel 12",
+    "vid": "Jw9bQsomta8",
+    "label": "Vol 2 Kapitel 12 · Verkettete Listen & Bäume: Hierarchien, Ordner & Organigramme",
+    "title": "Verkettete Listen & Bäume: Hierarchien, Ordner & Organigramme",
+    "summary": "Abbildung verschachtelter Dokumente, Ordnerbäume und rekursive Traversierung ohne Endlosschleifen.",
+    "url": "https://youtu.be/Jw9bQsomta8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 30,
+    "vol": 2,
+    "ch": "Kapitel 13",
+    "vid": "oRNTm4p0zas",
+    "label": "Vol 2 Kapitel 13 · Hashing & Suche: Treffer sofort finden mit Schlüsseln & Indizes",
+    "title": "Hashing & Suche: Treffer sofort finden mit Schlüsseln & Indizes",
+    "summary": "Hash-Kollisionen, invertierte Indizes, Textnormalisierung und warum exakte Abgleiche bei nachgestellten Leerzeichen fehlschlagen.",
+    "url": "https://youtu.be/oRNTm4p0zas?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 31,
+    "vol": 2,
+    "ch": "Kapitel 14",
+    "vid": "kckMrnaqn3I",
+    "label": "Vol 2 Kapitel 14 · Graphen & kürzeste Pfade: Beziehungen & Routen modellieren",
+    "title": "Graphen & kürzeste Pfade: Beziehungen & Routen modellieren",
+    "summary": "Knoten, Kanten, Breitensuche (BFS), Dijkstra-Algorithmus und Zyklenerkennung für Abhängigkeits- und Routing-Probleme.",
+    "url": "https://youtu.be/kckMrnaqn3I?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 32,
+    "vol": 2,
+    "ch": "Kapitel 15",
+    "vid": "m_dd4RKJnMM",
+    "label": "Vol 2 Kapitel 15 · Sortierung & Komplexität: Skalierungsregeln & Stabilität",
+    "title": "Sortierung & Komplexität: Skalierungsregeln & Stabilität",
+    "summary": "Warum O(n²) bei Datenverdopplung explodiert, stabiles Sortieren nach mehreren Kriterien und das Vermeiden unbeabsichtigter Performance-Verluste.",
+    "url": "https://youtu.be/m_dd4RKJnMM?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 33,
+    "vol": 2,
+    "ch": "Kapitel 16",
+    "vid": "ut0VZGfew8U",
+    "label": "Vol 2 Kapitel 16 · Funktionen, Module & Klassen: Refactoring ohne Verhaltensänderung",
+    "title": "Funktionen, Module & Klassen: Refactoring ohne Verhaltensänderung",
+    "summary": "Zerlegung langer Skripte in testbare Einheiten, abgesichert durch Tests auf funktionale Äquivalenz (Behavioral Equivalence Tests).",
+    "url": "https://youtu.be/ut0VZGfew8U?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 34,
+    "vol": 2,
+    "ch": "Kapitel 17",
+    "vid": "e4rmhTD04gc",
+    "label": "Vol 2 Kapitel 17 · Architekturmuster: Schichten, Pipelines & ereignisgesteuertes Design",
+    "title": "Architekturmuster: Schichten, Pipelines & ereignisgesteuertes Design",
+    "summary": "Saubere Strukturierung größerer Anwendungen, damit Änderungen isoliert und vorhersehbar bleiben.",
+    "url": "https://youtu.be/e4rmhTD04gc?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 35,
+    "vol": 2,
+    "ch": "Kapitel 18",
+    "vid": "RbjhjU_pFxU",
+    "label": "Vol 2 Kapitel 18 · Zustandsautomaten & Nebenläufigkeit: Übergangstabellen, Locks & Idempotenz",
+    "title": "Zustandsautomaten & Nebenläufigkeit: Übergangstabellen, Locks & Idempotenz",
+    "summary": "Verhinderung von Race Conditions und doppelten Ausführungen durch explizite Zustandsübergangsregeln.",
+    "url": "https://youtu.be/RbjhjU_pFxU?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 36,
+    "vol": 2,
+    "ch": "Kapitel 19",
+    "vid": "6HOc1S7qKas",
+    "label": "Vol 2 Kapitel 19 · Design-Review: Aus 'Sieht gut aus' wird 'Verifiziert'",
+    "title": "Design-Review: Aus 'Sieht gut aus' wird 'Verifiziert'",
+    "summary": "Spezifikationsmodelle, Fehlereinbringung (Fault Injection) und strukturierte Checklisten vor dem Produktivgang jedes Systems.",
+    "url": "https://youtu.be/6HOc1S7qKas?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 37,
+    "vol": 3,
+    "ch": "Kapitel 1",
+    "vid": "xhUkwiUk_hs",
+    "label": "Vol 3 Kapitel 1 · Simulationsregelung: Die Messen-Vergleichen-Handeln-Rückkopplungsschleife",
+    "title": "Simulationsregelung: Die Messen-Vergleichen-Handeln-Rückkopplungsschleife",
+    "summary": "Aufbau einer Raumtemperatursimulation von Grund auf, Proportionalregelung, bleibende Regelabweichung und Sicherheitsgrenzen.",
+    "url": "https://youtu.be/xhUkwiUk_hs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 38,
+    "vol": 3,
+    "ch": "Kapitel 2",
+    "vid": "CcBi-Q_-igs",
+    "label": "Vol 3 Kapitel 2 · PID-Regelung & Parametrierung: Vergangene, gegenwärtige & zukünftige Regelfehler kombiniert",
+    "title": "PID-Regelung & Parametrierung: Vergangene, gegenwärtige & zukünftige Regelfehler kombiniert",
+    "summary": "P (aktueller Fehler), I (integrierter Fehler), D (Änderungsrate), Ziegler-Nichols-Einstellung, Anti-Windup und Auswirkungen der Abtastzeit.",
+    "url": "https://youtu.be/CcBi-Q_-igs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 39,
+    "vol": 3,
+    "ch": "Kapitel 3",
+    "vid": "2sCvVTg1fs0",
+    "label": "Vol 3 Kapitel 3 · Sensoren & Rauschen: Ausreißer herausfiltern, bevor Messwerte genutzt werden",
+    "title": "Sensoren & Rauschen: Ausreißer herausfiltern, bevor Messwerte genutzt werden",
+    "summary": "Warum ein einzelner 50-°C-Ausreißer gleitende Mittelwerte unbrauchbar macht, während Median-EMA-Filterung und Kalman-Filter absolut stabil bleiben.",
+    "url": "https://youtu.be/2sCvVTg1fs0?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 40,
+    "vol": 3,
+    "ch": "Kapitel 4",
+    "vid": "f60r56btHqY",
+    "label": "Vol 3 Kapitel 4 · Optische Messtechnik 1: Von Pixeln zu Millimetern, Kalibrierung & Messunsicherheit",
+    "title": "Optische Messtechnik 1: Von Pixeln zu Millimetern, Kalibrierung & Messunsicherheit",
+    "summary": "Kantenerkennung, Referenz-Kalibriernormale, Objektivverzeichnung und Quantifizierung von Messfehlern.",
+    "url": "https://youtu.be/f60r56btHqY?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 41,
+    "vol": 3,
+    "ch": "Kapitel 5",
+    "vid": "02GayANxE8A",
+    "label": "Vol 3 Kapitel 5 · Optische Messtechnik 2: Schwerpunkte, Winkel & Toleranzprüfung",
+    "title": "Optische Messtechnik 2: Schwerpunkte, Winkel & Toleranzprüfung",
+    "summary": "Koordinatenkonventionen, Momentenwinkel, Fehlerprüfung und das Vermeiden von Fehlrückweisungen einwandfreier Teile.",
+    "url": "https://youtu.be/02GayANxE8A?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 42,
+    "vol": 3,
+    "ch": "Kapitel 6",
+    "vid": "8DbS7ckaIlI",
+    "label": "Vol 3 Kapitel 6 · Radroboter 1: Kinematik & Odometrie-Drift",
+    "title": "Radroboter 1: Kinematik & Odometrie-Drift",
+    "summary": "Drei unbemerkte Ursachen für fehlerhafte Encoder-Integration: Bogenintegration, Radkalibrierung und Orientierungsdrift (Heading Drift).",
+    "url": "https://youtu.be/8DbS7ckaIlI?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 43,
+    "vol": 3,
+    "ch": "Kapitel 7",
+    "vid": "ZCXIySBI9K8",
+    "label": "Vol 3 Kapitel 7 · Radroboter 2: Bahnverfolgung & Hindernisvermeidung",
+    "title": "Radroboter 2: Bahnverfolgung & Hindernisvermeidung",
+    "summary": "Pure-Pursuit-Bahnverfolgung, Abwägungen bei der Vorausschaudistanz (Lookahead Distance), dynamische Hindernisse und sichere Steuerungsvorgaben.",
+    "url": "https://youtu.be/ZCXIySBI9K8?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 44,
+    "vol": 3,
+    "ch": "Kapitel 8",
+    "vid": "uOJrtLctIQs",
+    "label": "Vol 3 Kapitel 8 · Roboterarm-Kinematik: Vorwärts-, inverse Kinematik & Singularitäten",
+    "title": "Roboterarm-Kinematik: Vorwärts-, inverse Kinematik & Singularitäten",
+    "summary": "Warum 'erreichbar' nicht gleich 'nutzbar' bedeutet: Gelenkgrenzen, Konfigurationslösungen (Ellenbogen oben/unten) und Vermeidung von Singularitäten.",
+    "url": "https://youtu.be/uOJrtLctIQs?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 45,
+    "vol": 3,
+    "ch": "Kapitel 9",
+    "vid": "lcp6Ocu_-5E",
+    "label": "Vol 3 Kapitel 9 · Mobile Manipulatoren: Koordinatenketten vom Kamerapixel bis zum Greifer",
+    "title": "Mobile Manipulatoren: Koordinatenketten vom Kamerapixel bis zum Greifer",
+    "summary": "Verkettung von Welt-, Basis-, Kamera- und Endeffektor-Koordinatensystemen unter strikter Einhaltung von Sicherheitsgrenzen im Arbeitsraum.",
+    "url": "https://youtu.be/lcp6Ocu_-5E?list=PLNOFHptKk6pY"
+  },
+  {
+    "num": 46,
+    "vol": 3,
+    "ch": "Kapitel 10",
+    "vid": "jnpIdOmW0OI",
+    "label": "Vol 3 Kapitel 10 · Humanoide Robotik & Serienfinale: Balance, Schrittsteuerung & pragmatisches Engineering",
+    "title": "Humanoide Robotik & Serienfinale: Balance, Schrittsteuerung & pragmatisches Engineering",
+    "summary": "Balance nach dem inversen Pendelmodell, Drehmomentgrenzen, warum Ausfallschritte die Stoßkompensation um das 2,5-Fache verbessern, und das Aufspüren von Simulationsfehlern.",
+    "url": "https://youtu.be/jnpIdOmW0OI?list=PLNOFHptKk6pY"
+  }
+]
